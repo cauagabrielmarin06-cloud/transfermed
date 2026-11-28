@@ -1473,6 +1473,44 @@
     "situacao": "em breve"
   },
   {
+    "id": "bc50c19a4762",
+    "faculdade_id": "fmp-petropolis",
+    "url_edital": "https://irp.cdn-website.com/8a247924/files/uploaded/Edital+transfer%C3%AAncia+Medicina+2027.1.pdf",
+    "modalidade": "externa",
+    "semestre_ingresso": "2027.1",
+    "inscricao_inicio": "2026-12-01",
+    "inscricao_fim": "2027-01-17",
+    "taxa_inscricao": 380.0,
+    "criterio_selecao": "análise de histórico/documentos",
+    "vagas_texto": [
+      "aberto o 1° Processo de Transferência para preenchimento da(s) vaga (s) existente(s) no Curso de",
+      "3.  DAS VAGAS",
+      "** Na existência de vagas supervenientes, poderão ser aceitas transferências do 2º ao 6º períodos.",
+      "3.2. Vaga superveniente é vaga disponibilizada posteriormente e não contemplada na tabela do item",
+      "3.2.2. O(A) candidato(a) à eventual vaga superveniente deverá cumprir todas as exigências deste",
+      "3.2.4. A análise da documentação à vaga superveniente somente será realizada em caso de oferta da"
+    ],
+    "evidencias": {
+      "semestre_ingresso": 1,
+      "inscricao_inicio": 1,
+      "inscricao_fim": 1,
+      "taxa_inscricao": 1,
+      "criterio_selecao": 3,
+      "vagas_texto": 1
+    },
+    "fonte_dados": "regras",
+    "status": "conferir",
+    "atualizado_em": "2026-11-28",
+    "detectado_em": "2026-11-28",
+    "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF.",
+    "instituicao": "Faculdade de Medicina de Petrópolis (FMP/UNIFASE)",
+    "cidade_uf": "Petrópolis/RJ",
+    "tipo": "particular",
+    "lat": -22.52,
+    "lon": -43.1926,
+    "situacao": "em breve"
+  },
+  {
     "fonte_dados": "manual",
     "conferido_em": "2026-10-29",
     "atualizado_em": "2026-10-26",
