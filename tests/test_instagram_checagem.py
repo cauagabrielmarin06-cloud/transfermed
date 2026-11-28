@@ -19,6 +19,12 @@ from tests.test_instagram_dia import EDITAIS, FACS, RESULTADOS, TERCA, _edital  
 ANTIGO = Path(__file__).resolve().parent / "fixtures" / "instagram_post_antigo_2026-11-10"
 UCB = Path(__file__).resolve().parent / "fixtures" / "instagram_post_ucb_2026-11-10"  # reprovado em 09/11: resumo entre aspas, 5 páginas, gancho vago
 HOJE = "2026-11-10"
+FIXTURES = Path(__file__).resolve().parent / "fixtures"   # posts de 10 e 11/11 guardados aqui: docs/social só guarda 14 dias (o gerador poda) e o teste caiu em 25/11
+
+
+def _dados_fixos():
+    foto = json.loads((FIXTURES / "dados_pautas_instagram_2026-11-24.json").read_text(encoding="utf-8"))
+    return foto["editais"], {f["id"]: f for f in foto["faculdades"]}
 
 
 def _unip_como_estava():
@@ -65,9 +71,9 @@ class RegraAPorCampo(unittest.TestCase):
         self.assertTrue(any("sem faculdade conhecida" in x for x in ck.checar(_post(fatos=fatos), eds, facs, HOJE)))
 
     def test_post_de_11_11_do_dono_passa_com_os_dados_reais(self):
-        editais, facs = dia._dados()
-        post = ck.post_de_pasta(PASTA / "docs" / "social" / "2026-11-11")
-        self.assertEqual(ck.checar(post, editais, facs, "2026-11-11"), [])
+        editais, facs = _dados_fixos()
+        post = ck.post_de_pasta(FIXTURES / "instagram_post_2026-11-11")
+        self.assertEqual(ck.checar(post, editais, facs, "2026-11-11", pasta_social=FIXTURES / "sem-vizinhos", padrao=False), [])
 
     def test_post_com_o_prazo_da_unex_vitoria_da_conquista_reprova_nos_dados_reais(self):
         editais, facs = dia._dados()
@@ -129,11 +135,12 @@ class PostUcbReprovado(unittest.TestCase):
         self.assertIn("Leia o edital com atenção", texto)
 
     def test_o_post_revisado_de_10_11_passa(self):
-        pasta = PASTA / "docs" / "social" / HOJE
+        pasta = FIXTURES / "instagram_post_2026-11-10"
         post = ck.post_de_pasta(pasta)
         self.assertEqual(post["usados"], ["0bfe52b7ab9f", "ebbabac553c6"])
         self.assertNotIn("“", " ".join(post["textos"]) + post["legenda"])
-        self.assertEqual(ck.checar(post, [e for e in dia._dados()[0]], dia._dados()[1], HOJE), [])
+        editais, facs = _dados_fixos()
+        self.assertEqual(ck.checar(post, editais, facs, HOJE, pasta_social=FIXTURES / "sem-vizinhos", padrao=False), [])
 
 
 class RegrasEFG(unittest.TestCase):
@@ -226,7 +233,7 @@ class PostRevisado(unittest.TestCase):
             self.assertEqual(post["fatos"][0]["pagina"], "2")
 
     def test_o_post_de_10_11_no_repositorio_esta_marcado_como_revisado(self):
-        self.assertTrue(dia.revisado_pelo_dono(PASTA / "docs" / "social" / HOJE))
+        self.assertTrue(dia.revisado_pelo_dono(FIXTURES / "instagram_post_2026-11-10"))
 
 
 class RegraA(unittest.TestCase):
