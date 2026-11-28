@@ -1837,6 +1837,42 @@
     "situacao": "aberto"
   },
   {
+    "id": "3e0d65b7642c",
+    "faculdade_id": "pitagoras-eunapolis",
+    "url_edital": "https://selecao.econrio.com.br/modulo/arquivos/26262/inscricao/edital/26262_-_pit_eunapolis_te-pd_2027.1_onda_2.pdf",
+    "modalidade": "externa",
+    "semestre_ingresso": "2027.1",
+    "inscricao_inicio": "2026-11-24",
+    "inscricao_fim": "2027-01-12",
+    "taxa_inscricao": 250.0,
+    "vagas_texto": [
+      "1.2 Este Processo Seletivo visa o provimento de 03 (três) vagas para fins de Transferência Externa e de",
+      "07 (sete) vagas para Portador de Diploma.",
+      "2. CURSO, VAGAS E TURNO OFERECIDO",
+      "2.1 Serão oferecidas 10 (dez) vagas, conforme apresentado a seguir:",
+      "2.5 O número de vagas oferecidas neste processo seletivo poderá sofrer alteração em função de decisão ou",
+      "3.1 Poderão concorrer às vagas previstas neste Edital os candidatos que atenderem ao seguinte pré-"
+    ],
+    "evidencias": {
+      "semestre_ingresso": 1,
+      "inscricao_inicio": 1,
+      "inscricao_fim": 3,
+      "taxa_inscricao": 3,
+      "vagas_texto": 1
+    },
+    "fonte_dados": "regras",
+    "status": "conferir",
+    "atualizado_em": "2026-11-28",
+    "detectado_em": "2026-11-28",
+    "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF.",
+    "instituicao": "Faculdade Pitágoras de Medicina de Eunápolis",
+    "cidade_uf": "Eunápolis/BA",
+    "tipo": "particular",
+    "lat": -16.3715,
+    "lon": -39.5821,
+    "situacao": "aberto"
+  },
+  {
     "id": "2a41032a42e9",
     "faculdade_id": "unifipa",
     "url_edital": "https://unifipa.edu.br/media/editais/06805f7e977a256bd978fd199f88140b.pdf",
