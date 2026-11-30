@@ -1,0 +1,113 @@
+{
+ "data": "2026-11-20",
+ "dia_da_semana": "sexta",
+ "tipo": "numeros-do-raio-x",
+ "imagens": [
+  "https://www.transfermed.com.br/social/2026-11-20/01.jpg",
+  "https://www.transfermed.com.br/social/2026-11-20/02.jpg",
+  "https://www.transfermed.com.br/social/2026-11-20/03.jpg",
+  "https://www.transfermed.com.br/social/2026-11-20/04.jpg"
+ ],
+ "texto_alternativo": [
+  "Números do Raio-X. 246 candidatos para 2 vagas em Medicina. Unicamp, vagas remanescentes 2027, Medicina (Integral): 123 candidatos para cada vaga. O processo já passou. Fonte: Comvest, Vagas Remanescentes 2027, p. 1. Arraste e veja →.",
+  "O que o documento da Comvest mostra. Candidatos. Medicina (Integral), vagas remanescentes 2027. 246. Comvest, Vagas Remanescentes 2027, p. 1. Vagas. Medicina (Integral), vagas remanescentes 2027. 2. Comvest, Vagas Remanescentes 2027, p. 1. Relação candidatos por vaga. Medicina (Integral), vagas remanescentes 2027. 123. Comvest, Vagas Remanescentes 2027, p. 1.",
+  "Quem entra nessa lista. Alunos da Unicamp em outro curso. Remanescentes 2027, Segmento I. Segmento I. Comvest, p. 2. Alunos de outras faculdades, do Brasil ou do exterior. Remanescentes 2027, Segmento II. Segmento II. Comvest, p. 2. Portadores de diploma de outro curso. Remanescentes 2027, Segmento III. Segmento III. Comvest, p. 2.",
+  "Quer ver os números da sua faculdade?. O Raio-X mostra vagas e classificados quando a faculdade publica. O alerta grátis avisa quando abrir um edital. Ative o alerta grátis · link na bio. Confira sempre o edital oficial."
+ ],
+ "carrossel": true,
+ "usados": [
+  "d0e8257830c7"
+ ],
+ "fatos": [
+  {
+   "faculdade": "UNICAMP",
+   "edital": "d0e8257830c7",
+   "campo": "raio_x_vagas",
+   "pagina": "1"
+  },
+  {
+   "faculdade": "UNICAMP",
+   "edital": "d0e8257830c7",
+   "campo": "raio_x_segmentos",
+   "pagina": "2"
+  }
+ ],
+ "textos": [
+  "NÚMEROS DO RAIO-X\n246 candidatos para\n2 vagas em Medicina\nUnicamp, vagas remanescentes 2027, Medicina\n(Integral): 123 candidatos para cada vaga. O\nprocesso já passou.\nFonte: Comvest, Vagas Remanescentes 2027, p. 1\nArraste e veja →",
+  "O QUE O DOCUMENTO DA COMVEST MOSTRA\nCandidatos\nMedicina (Integral), vagas remanescentes 2027\n246\nComvest, Vagas Remanescentes 2027, p. 1\nVagas\nMedicina (Integral), vagas remanescentes 2027\n2\nComvest, Vagas Remanescentes 2027, p. 1\nRelação candidatos por vaga\nMedicina (Integral), vagas remanescentes 2027\n123\nComvest, Vagas Remanescentes 2027, p. 1",
+  "QUEM ENTRA NESSA LISTA\nAlunos da Unicamp em outro curso\nRemanescentes 2027, Segmento I\nSegmento I\nComvest, p. 2\nAlunos de outras faculdades, do Brasil\nou do exterior\nRemanescentes 2027, Segmento II\nSegmento II\nComvest, p. 2\nPortadores de diploma de outro curso\nRemanescentes 2027, Segmento III\nSegmento III\nComvest, p. 2",
+  "Quer ver os números da\nsua faculdade?\nO Raio-X mostra vagas e classificados quando a\nfaculdade publica. O alerta grátis avisa quando\nabrir um edital.\nAtive o alerta grátis · link na bio\nConfira sempre o edital oficial.\ntransfermed.com.br"
+ ],
+ "telas": [
+  {
+   "tipo": "capa",
+   "cor": "agua",
+   "kicker": "Números do Raio-X",
+   "titulo": "246 candidatos para 2 vagas em Medicina",
+   "apoio": "Unicamp, vagas remanescentes 2027, Medicina (Integral): 123 candidatos para cada vaga. O processo já passou.",
+   "botao": "Arraste e veja →",
+   "fonte": "Fonte: Comvest, Vagas Remanescentes 2027, p. 1"
+  },
+  {
+   "tipo": "cartoes",
+   "cor": "agua",
+   "kicker": "O que o documento da Comvest mostra",
+   "cartoes": [
+    {
+     "nome": "Candidatos",
+     "detalhe": "Medicina (Integral), vagas remanescentes 2027",
+     "prazo": "246",
+     "fonte": "Comvest, Vagas Remanescentes 2027, p. 1"
+    },
+    {
+     "nome": "Vagas",
+     "detalhe": "Medicina (Integral), vagas remanescentes 2027",
+     "prazo": "2",
+     "fonte": "Comvest, Vagas Remanescentes 2027, p. 1"
+    },
+    {
+     "nome": "Relação candidatos por vaga",
+     "detalhe": "Medicina (Integral), vagas remanescentes 2027",
+     "prazo": "123",
+     "fonte": "Comvest, Vagas Remanescentes 2027, p. 1"
+    }
+   ]
+  },
+  {
+   "tipo": "cartoes",
+   "cor": "agua",
+   "kicker": "Quem entra nessa lista",
+   "cartoes": [
+    {
+     "nome": "Alunos da Unicamp em outro curso",
+     "detalhe": "Remanescentes 2027, Segmento I",
+     "prazo": "Segmento I",
+     "fonte": "Comvest, p. 2"
+    },
+    {
+     "nome": "Alunos de outras faculdades, do Brasil ou do exterior",
+     "detalhe": "Remanescentes 2027, Segmento II",
+     "prazo": "Segmento II",
+     "fonte": "Comvest, p. 2"
+    },
+    {
+     "nome": "Portadores de diploma de outro curso",
+     "detalhe": "Remanescentes 2027, Segmento III",
+     "prazo": "Segmento III",
+     "fonte": "Comvest, p. 2"
+    }
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "titulo": "Quer ver os números da sua faculdade?",
+   "apoio": "O Raio-X mostra vagas e classificados quando a faculdade publica. O alerta grátis avisa quando abrir um edital.",
+   "botao": "Ative o alerta grátis · link na bio",
+   "rodape": "Confira sempre o edital oficial."
+  }
+ ],
+ "gancho": "246 candidatos para 2 vagas em Medicina",
+ "nota": "Pauta curada (BANCO #1); passou em ck.checar com os dados de 2026-11-16",
+ "gerado_em": "2026-11-12T01:10:54-03:00",
+ "curado": true
+}

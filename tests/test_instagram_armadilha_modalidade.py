@@ -18,7 +18,8 @@ import instagram_dia as dia  # noqa: E402
 from tests.test_instagram_dia import EDITAIS, FACS, RESULTADOS, TERCA  # noqa: E402
 
 REPROVADO = Path(__file__).resolve().parent / "fixtures" / "instagram_post_reprovado_2026-11-24"
-SOCIAL = PASTA / "docs" / "social"
+SOCIAL = Path(__file__).resolve().parent / "fixtures" / "instagram_posts_24_a_29"   # cópia: docs/social guarda só 14 dias
+FOTO = Path(__file__).resolve().parent / "fixtures" / "dados_pautas_instagram_2026-11-24.json"
 
 
 def _editais(**mud_e900):
@@ -169,10 +170,11 @@ class DiaSemPostNaoDeixaPostVelho(unittest.TestCase):
 
 
 class PostsDe24a29DeNovembro(unittest.TestCase):
-    """Os arquivos de docs/social de 24 a 29/11 (regerados com o gerador corrigido) passam nas duas regras novas, com os dados reais de cada dia."""
+    """Cópias (tests/fixtures) dos arquivos de 24 a 29/11, regerados com o gerador corrigido, passam nas duas regras novas, com a foto dos dados de 24/11."""
 
     def test_nenhum_post_de_24_a_29_tem_problema_de_modalidade_ou_de_armadilha(self):
-        editais, facs = dia._dados()
+        foto = json.loads(FOTO.read_text(encoding="utf-8"))
+        editais, facs = foto["editais"], {f["id"]: f for f in foto["faculdades"]}
         existentes = 0
         for d in ("2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"):
             pasta = SOCIAL / d
@@ -182,7 +184,7 @@ class PostsDe24a29DeNovembro(unittest.TestCase):
                 continue
             existentes += 1
             post = ck.post_de_pasta(pasta)
-            ruins = [x for x in ck.checar(post, editais, facs, d, padrao=False) if x.startswith(("(M)", "(R)"))]
+            ruins = [x for x in ck.checar(post, editais, facs, d, padrao=False, pasta_social=SOCIAL) if x.startswith(("(M)", "(R)"))]
             self.assertEqual(ruins, [], d)
         self.assertGreaterEqual(existentes, 1)
 

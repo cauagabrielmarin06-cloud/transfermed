@@ -170,14 +170,12 @@ class FaculdadeEmDiasSeguidos(unittest.TestCase):
             self.assertTrue(any(x.startswith("(V)") for x in ck.checar(r, editais, facs, "2026-11-14", pasta_social=pasta)))
 
     def test_posts_publicados_de_13_a_22_nao_repetem_faculdade_em_dias_seguidos(self):
-        """Prova com os arquivos de docs/social: a FPP fica só em 17/11 e nenhum par de dias seguidos compartilha faculdade."""
-        posts = {}
-        for pasta in sorted(ck.SOCIAL.glob("2026-11-*")):
-            if "2026-11-13" <= pasta.name <= "2026-11-22" and (pasta / "post.json").exists():
-                posts[pasta.name] = json.loads((pasta / "post.json").read_text(encoding="utf-8"))
-        self.assertGreaterEqual(len(posts), 10)
+        """Prova com cópias dos post.json de 13 a 22/11 (tests/fixtures/instagram_posts_13_a_22): docs/social guarda só 14 dias, e lendo de lá o teste caiu em 29/11."""
+        base = Path(__file__).resolve().parent / "fixtures" / "instagram_posts_13_a_22"
+        posts = {p.parent.name: json.loads(p.read_text(encoding="utf-8")) for p in sorted(base.glob("2026-11-*/post.json"))}
+        self.assertEqual(len(posts), 10)
         for d, post in posts.items():
-            self.assertEqual(ck.repete_faculdade_vizinha(post, d), [], d)
+            self.assertEqual(ck.repete_faculdade_vizinha(post, d, pasta=base), [], d)
         com_fpp = [d for d, p in posts.items() if "fpp" in ck.faculdades_do_post(p) and p["tipo"] not in ck.POSTS_DE_LISTA]
         self.assertEqual(com_fpp, ["2026-11-17"])
 
