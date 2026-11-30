@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-01",
+ "dia_da_semana": "terça",
+ "tipo": "armadilha-do-edital",
+ "imagens": [
+  "https://www.transfermed.com.br/social/2026-12-01/01.jpg"
+ ],
+ "texto_alternativo": [
+  "Armadilha do edital. UNIFAA: 10 vagas, 2 classificados. Ative o alerta grátis · link na bio. Confira sempre o edital oficial. UNIFAA · Valença (RJ) · Transferência externa. Edital: 10 vagas. Resultado oficial: 2 classificados. Vagas no edital não são classificados no resultado. O processo já terminou. edital, p. 1 · resultado, p. 1."
+ ],
+ "carrossel": false,
+ "usados": [
+  "9f1d5ec46f7b"
+ ],
+ "fatos": [
+  {
+   "faculdade": "UNIFAA",
+   "edital": "9f1d5ec46f7b",
+   "campo": "raio_x_vagas",
+   "pagina": "1"
+  },
+  {
+   "faculdade": "UNIFAA",
+   "edital": "9f1d5ec46f7b",
+   "campo": "raio_x_classificados",
+   "pagina": "1"
+  }
+ ],
+ "textos": [
+  "ARMADILHA DO EDITAL\nUNIFAA: 10 vagas, 2\nclassificados\nUNIFAA · Valença (RJ) · Transferência externa\nEdital: 10 vagas\nResultado oficial: 2 classificados\nVagas no edital não são classificados no resultado.\nO processo já terminou.\nedital, p. 1 · resultado, p. 1\nAtive o alerta grátis · link na bio\nConfira sempre o edital oficial.\ntransfermed.com.br"
+ ],
+ "telas": [
+  {
+   "tipo": "armadilha",
+   "kicker": "Armadilha do edital",
+   "titulo": "UNIFAA: 10 vagas, 2 classificados",
+   "cartao": {
+    "linha": "UNIFAA · Valença (RJ) · Transferência externa",
+    "destaque": "Edital: 10 vagas",
+    "destaque2": "Resultado oficial: 2 classificados",
+    "apoio": "Vagas no edital não são classificados no resultado. O processo já terminou.",
+    "fonte": "edital, p. 1 · resultado, p. 1"
+   },
+   "botao": "Ative o alerta grátis · link na bio",
+   "rodape": "Confira sempre o edital oficial."
+  }
+ ],
+ "gancho": "UNIFAA: 10 vagas, 2 classificados",
+ "nota": "",
+ "gerado_em": "2026-11-29T23:53:53-03:00"
+}

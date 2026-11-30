@@ -1,0 +1,9 @@
+# Fontes do post de quarta, 02/12/2026 (prazos-14-dias)
+Confira cada dado no edital oficial antes de publicar. Se algum estiver diferente, não poste e avise.
+
+- UNEX (Jequié/BA): `cebb92695494`, prazo 2026-12-04, página 2 (https://unex.edu.br/wp-content/uploads/2022/07/Edital-1°-processo-seletivo-por-Transferencia-Externa-Medicina-UNEX-2027.1-A-2.pdf)
+- UNOESTE (Guarujá/SP): `ebbabac553c6`, prazo 2026-12-07, página 3 (https://www.unoeste.br/content/documentos/transferencia/Edital-Medicina-2027-1.pdf)
+- UNOESTE (Guarujá/SP): `df64cb906f3f`, prazo 2026-12-07, página 3 (https://www.unoeste.br/content/documentos/transferencia/Edital-Medicina-2027-1.pdf)
+- UNOESTE (Jaú/SP): `0bfe52b7ab9f`, prazo 2026-12-07, página 3 (https://www.unoeste.br/content/documentos/transferencia/Edital-Medicina-2027-1.pdf)
+- UNOESTE (Jaú/SP): `c396ff22dfa7`, prazo 2026-12-07, página 3 (https://www.unoeste.br/content/documentos/transferencia/Edital-Medicina-2027-1.pdf)
+- UNIFIPA (Catanduva/SP): `a7c31a4afe95`, prazo 2026-12-09, página 2 (https://unifipa.edu.br/media/editais/c893cbdd17a497b9c069c1d4aba195e4.pdf)

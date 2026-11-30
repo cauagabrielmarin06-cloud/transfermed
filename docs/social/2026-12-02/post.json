@@ -1,0 +1,151 @@
+{
+ "data": "2026-12-02",
+ "dia_da_semana": "quarta",
+ "tipo": "prazos-14-dias",
+ "imagens": [
+  "https://www.transfermed.com.br/social/2026-12-02/01.jpg",
+  "https://www.transfermed.com.br/social/2026-12-02/02.jpg",
+  "https://www.transfermed.com.br/social/2026-12-02/03.jpg",
+  "https://www.transfermed.com.br/social/2026-12-02/04.jpg",
+  "https://www.transfermed.com.br/social/2026-12-02/05.jpg"
+ ],
+ "texto_alternativo": [
+  "Os prazos mais próximos. Estes 6 editais fecham a inscrição até 09/12. Transferência em Medicina, com o prazo conferido no edital oficial. Fontes: edital de cada faculdade (UNEX p. 2; UNOESTE p. 3; UNIFIPA p. 2). Arraste e veja →.",
+  "Fecha primeiro. Faculdade de Excelência (UNEX) – Jequié. Jequié (BA) · Transferência externa. Inscrições até 04/12/2026. edital, p. 2. Universidade do Oeste Paulista (UNOESTE) – Campus Guarujá. Guarujá (SP) · Transferência externa. Inscrições até 07/12/2026. edital, p. 3.",
+  "E logo depois. Universidade do Oeste Paulista (UNOESTE) – Campus Guarujá. Guarujá (SP) · Portador de diploma. Inscrições até 07/12/2026. edital, p. 3. Universidade do Oeste Paulista (UNOESTE) – Campus Jaú. Jaú (SP) · Transferência externa. Inscrições até 07/12/2026. edital, p. 3.",
+  "E logo depois. Universidade do Oeste Paulista (UNOESTE) – Campus Jaú. Jaú (SP) · Portador de diploma. Inscrições até 07/12/2026. edital, p. 3. Centro Universitário Padre Albino (UNIFIPA/FAMECA). Catanduva (SP) · Transferência externa. Inscrições até 09/12/2026. edital, p. 2.",
+  "Seu documento está pronto antes do prazo?. Cada edital pede documentos e prazos diferentes. O alerta grátis avisa antes de cada prazo, e o diagnóstico mostra quais combinam com o seu período. Ative o alerta grátis · link na bio. Confira sempre o edital oficial."
+ ],
+ "carrossel": true,
+ "usados": [
+  "cebb92695494",
+  "ebbabac553c6",
+  "df64cb906f3f",
+  "0bfe52b7ab9f",
+  "c396ff22dfa7",
+  "a7c31a4afe95"
+ ],
+ "fatos": [
+  {
+   "faculdade": "UNEX",
+   "edital": "cebb92695494",
+   "campo": "inscricao_fim",
+   "pagina": "2"
+  },
+  {
+   "faculdade": "UNOESTE",
+   "edital": "ebbabac553c6",
+   "campo": "inscricao_fim",
+   "pagina": "3"
+  },
+  {
+   "faculdade": "UNOESTE",
+   "edital": "df64cb906f3f",
+   "campo": "inscricao_fim",
+   "pagina": "3"
+  },
+  {
+   "faculdade": "UNOESTE",
+   "edital": "0bfe52b7ab9f",
+   "campo": "inscricao_fim",
+   "pagina": "3"
+  },
+  {
+   "faculdade": "UNOESTE",
+   "edital": "c396ff22dfa7",
+   "campo": "inscricao_fim",
+   "pagina": "3"
+  },
+  {
+   "faculdade": "UNIFIPA",
+   "edital": "a7c31a4afe95",
+   "campo": "inscricao_fim",
+   "pagina": "2"
+  }
+ ],
+ "textos": [
+  "OS PRAZOS MAIS PRÓXIMOS\nEstes 6 editais\nfecham a inscrição\naté 09/12\nTransferência em Medicina, com o prazo conferido\nno edital oficial.\nFontes: edital de cada faculdade (UNEX p. 2; UNOESTE p. 3; UNIFIPA\np. 2)\nArraste e veja →",
+  "FECHA PRIMEIRO\nFaculdade de Excelência (UNEX) –\nJequié\nJequié (BA) · Transferência externa\nInscrições até 04/12/2026\nedital, p. 2\nUniversidade do Oeste Paulista\n(UNOESTE) – Campus Guarujá\nGuarujá (SP) · Transferência externa\nInscrições até 07/12/2026\nedital, p. 3",
+  "E LOGO DEPOIS\nUniversidade do Oeste Paulista\n(UNOESTE) – Campus Guarujá\nGuarujá (SP) · Portador de diploma\nInscrições até 07/12/2026\nedital, p. 3\nUniversidade do Oeste Paulista\n(UNOESTE) – Campus Jaú\nJaú (SP) · Transferência externa\nInscrições até 07/12/2026\nedital, p. 3",
+  "E LOGO DEPOIS\nUniversidade do Oeste Paulista\n(UNOESTE) – Campus Jaú\nJaú (SP) · Portador de diploma\nInscrições até 07/12/2026\nedital, p. 3\nCentro Universitário Padre Albino\n(UNIFIPA/FAMECA)\nCatanduva (SP) · Transferência externa\nInscrições até 09/12/2026\nedital, p. 2",
+  "Seu documento está\npronto antes do prazo?\nCada edital pede documentos e prazos\ndiferentes. O alerta grátis avisa antes de cada\nprazo, e o diagnóstico mostra quais combinam\ncom o seu período.\nAtive o alerta grátis · link na bio\nConfira sempre o edital oficial.\ntransfermed.com.br"
+ ],
+ "telas": [
+  {
+   "tipo": "capa",
+   "cor": "ambar",
+   "kicker": "Os prazos mais próximos",
+   "titulo": "Estes 6 editais fecham a inscrição até 09/12",
+   "apoio": "Transferência em Medicina, com o prazo conferido no edital oficial.",
+   "botao": "Arraste e veja →",
+   "fonte": "Fontes: edital de cada faculdade (UNEX p. 2; UNOESTE p. 3; UNIFIPA p. 2)"
+  },
+  {
+   "tipo": "cartoes",
+   "cor": "ambar",
+   "kicker": "Fecha primeiro",
+   "cartoes": [
+    {
+     "nome": "Faculdade de Excelência (UNEX) – Jequié",
+     "detalhe": "Jequié (BA) · Transferência externa",
+     "prazo": "Inscrições até 04/12/2026",
+     "fonte": "edital, p. 2"
+    },
+    {
+     "nome": "Universidade do Oeste Paulista (UNOESTE) – Campus Guarujá",
+     "detalhe": "Guarujá (SP) · Transferência externa",
+     "prazo": "Inscrições até 07/12/2026",
+     "fonte": "edital, p. 3"
+    }
+   ]
+  },
+  {
+   "tipo": "cartoes",
+   "cor": "ambar",
+   "kicker": "E logo depois",
+   "cartoes": [
+    {
+     "nome": "Universidade do Oeste Paulista (UNOESTE) – Campus Guarujá",
+     "detalhe": "Guarujá (SP) · Portador de diploma",
+     "prazo": "Inscrições até 07/12/2026",
+     "fonte": "edital, p. 3"
+    },
+    {
+     "nome": "Universidade do Oeste Paulista (UNOESTE) – Campus Jaú",
+     "detalhe": "Jaú (SP) · Transferência externa",
+     "prazo": "Inscrições até 07/12/2026",
+     "fonte": "edital, p. 3"
+    }
+   ]
+  },
+  {
+   "tipo": "cartoes",
+   "cor": "ambar",
+   "kicker": "E logo depois",
+   "cartoes": [
+    {
+     "nome": "Universidade do Oeste Paulista (UNOESTE) – Campus Jaú",
+     "detalhe": "Jaú (SP) · Portador de diploma",
+     "prazo": "Inscrições até 07/12/2026",
+     "fonte": "edital, p. 3"
+    },
+    {
+     "nome": "Centro Universitário Padre Albino (UNIFIPA/FAMECA)",
+     "detalhe": "Catanduva (SP) · Transferência externa",
+     "prazo": "Inscrições até 09/12/2026",
+     "fonte": "edital, p. 2"
+    }
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "titulo": "Seu documento está pronto antes do prazo?",
+   "apoio": "Cada edital pede documentos e prazos diferentes. O alerta grátis avisa antes de cada prazo, e o diagnóstico mostra quais combinam com o seu período.",
+   "botao": "Ative o alerta grátis · link na bio",
+   "rodape": "Confira sempre o edital oficial."
+  }
+ ],
+ "gancho": "Estes 6 editais fecham a inscrição até 09/12",
+ "nota": "",
+ "gerado_em": "2026-11-29T23:53:54-03:00"
+}
