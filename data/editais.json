@@ -1508,7 +1508,7 @@
     "tipo": "particular",
     "lat": -22.52,
     "lon": -43.1926,
-    "situacao": "em breve"
+    "situacao": "aberto"
   },
   {
     "fonte_dados": "manual",
@@ -2894,7 +2894,7 @@
     "tipo": "particular",
     "lat": -22.9129,
     "lon": -43.2003,
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "numero_edital": "Processo Seletivo para Transferência Externa e Portador de Diploma 2027.1 (Medicina UVA)",
     "modalidade": "externa",
     "semestre_ingresso": "2027.1",
@@ -3114,7 +3114,7 @@
     "tipo": "particular",
     "lat": -22.9129,
     "lon": -43.2003,
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "numero_edital": "Processo Seletivo para Transferência Externa e Portador de Diploma 2027.1 (Medicina UVA)",
     "modalidade": "portador_diploma",
     "semestre_ingresso": "2027.1",
@@ -3278,7 +3278,7 @@
     "lat": -25.4195,
     "lon": -49.2646,
     "status": "ok",
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "checklist": {
       "conferido_em": "2026-11-06",
       "etapas": [
@@ -3437,7 +3437,7 @@
     "tipo": "pública estadual",
     "lat": -22.8837,
     "lon": -48.4437,
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "conferir_campos": {
       "edital": "Datas suspeitas: inscricao_inicio com ano improvável (2007-12-20); semestre de ingresso 2021.1 não combina com inscrição em 2026."
     }

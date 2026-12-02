@@ -15,10 +15,5 @@ DESCRIPTION:Ficha no Transfermed: https://www.transfermed.com.br/edital/fac
 URL:https://www.transfermed.com.br/edital/facmais-ituiutaba-externa-2027-1-
  da7ad7/
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:FacMais Ituiutaba · último dia de inscrição
-TRIGGER:-P1DT15H
-END:VALARM
 END:VEVENT
 END:VCALENDAR
