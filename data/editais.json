@@ -2888,7 +2888,7 @@
       }
     ],
     "conferido_em": "2026-11-12",
-    "situacao": "aberto"
+    "situacao": "encerrado"
   },
   {
     "id": "2a698cddcbf7",
@@ -2948,7 +2948,7 @@
     "tipo": "particular",
     "lat": -19.7472,
     "lon": -47.9381,
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "data_resultado": "2026-12-11",
     "data_matricula": "2026-12-11",
     "data_matricula_fim": "2026-12-16"
