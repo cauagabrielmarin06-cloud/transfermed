@@ -2775,7 +2775,7 @@
     "tipo": "particular",
     "lat": -13.8578,
     "lon": -40.0853,
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "resultado_texto": "1 dia útil depois da análise dos documentos (até 48 h, no site da UNEX)",
     "matricula_texto": "2 dias úteis depois do resultado",
     "retificacoes": [
@@ -2817,7 +2817,7 @@
     "tipo": "pública estadual",
     "lat": -22.2171,
     "lon": -49.9501,
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "conferir_campos": {
       "edital": "Datas suspeitas: inscricao_inicio com ano improvável (2007-12-20)."
     }
