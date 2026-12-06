@@ -1,0 +1,330 @@
+{
+ "data": "2026-12-07",
+ "dia_da_semana": "segunda",
+ "tipo": "editais-abertos-da-semana",
+ "imagens": [
+  "https://www.transfermed.com.br/social/2026-12-07/01.jpg",
+  "https://www.transfermed.com.br/social/2026-12-07/02.jpg",
+  "https://www.transfermed.com.br/social/2026-12-07/03.jpg",
+  "https://www.transfermed.com.br/social/2026-12-07/04.jpg",
+  "https://www.transfermed.com.br/social/2026-12-07/05.jpg",
+  "https://www.transfermed.com.br/social/2026-12-07/06.jpg",
+  "https://www.transfermed.com.br/social/2026-12-07/07.jpg",
+  "https://www.transfermed.com.br/social/2026-12-07/08.jpg",
+  "https://www.transfermed.com.br/social/2026-12-07/09.jpg",
+  "https://www.transfermed.com.br/social/2026-12-07/10.jpg"
+ ],
+ "texto_alternativo": [
+  "Radar da semana. Estes 16 editais de Medicina têm inscrição aberta. Dados conferidos no edital oficial, em ordem de prazo. Por estado: SP: 6 · BA: 5 · RJ: 4 · PR: 1. Arraste e veja →.",
+  "Fecha primeiro. Centro Universitário Padre Albino (UNIFIPA/FAMECA). Catanduva (SP) · Transferência externa. Inscrições até 09/12/2026. edital, p. 2. Centro Universitário de Jaguariúna (UniFAJ). Jaguariúna (SP) · Transferência externa. Inscrições até 10/12/2026. edital, p. 1.",
+  "Depois, em ordem de prazo. Estácio IDOMED – Alagoinhas. Alagoinhas (BA) · Para quem estuda no exterior. Inscrições até 14/01/2027. edital, Anexo 1, p. 1. Estácio IDOMED – Juazeiro. Juazeiro (BA) · Para quem estuda no exterior. Inscrições até 14/01/2027. edital, Anexo 1, p. 1.",
+  "Depois, em ordem de prazo. Estácio IDOMED – Città. Rio de Janeiro (RJ) · Para quem estuda no exterior. Inscrições até 14/01/2027. edital, Anexo 1, p. 1. Estácio IDOMED – Vista Carioca. Rio de Janeiro (RJ) · Para quem estuda no exterior. Inscrições até 14/01/2027. edital, Anexo 1, p. 1.",
+  "Depois, em ordem de prazo. Universidade Paulista (UNIP) – Câmpus Campinas. Campinas (SP) · Transferência externa. Inscrições até 12/02/2027. edital, p. 2. Universidade Paulista (UNIP) – Câmpus Alphaville (Santana de Parnaíba). Santana de Parnaíba (SP) · Transferência externa. Inscrições até 12/02/2027. edital, p. 2.",
+  "Depois, em ordem de prazo. Universidade Paulista (UNIP) – Câmpus São José do Rio Pardo. São José do Rio Pardo (SP) · Transferência externa. Inscrições até 12/02/2027. edital, p. 2. Universidade Paulista (UNIP) – Câmpus Sorocaba. Sorocaba (SP) · Transferência externa. Inscrições até 12/02/2027. edital, p. 2.",
+  "Depois, em ordem de prazo. Centro Universitário Integrado – Campo Mourão. Campo Mourão (PR) · Transferência externa. Inscrições até 01/03/2027. edital, p. 2. Estácio IDOMED – Alagoinhas. Alagoinhas (BA) · Transferência externa. Inscrições até 08/03/2027. edital, Anexo 1, p. 1.",
+  "Depois, em ordem de prazo. Estácio IDOMED – Juazeiro. Juazeiro (BA) · Transferência externa. Inscrições até 08/03/2027. edital, Anexo 1, p. 1. Estácio IDOMED – Città. Rio de Janeiro (RJ) · Transferência externa. Inscrições até 08/03/2027. edital, Anexo 1, p. 1.",
+  "Depois, em ordem de prazo. Estácio IDOMED – Vista Carioca. Rio de Janeiro (RJ) · Transferência externa. Inscrições até 08/03/2027. edital, Anexo 1, p. 1. Faculdade de Excelência (UNEX) – Itabuna. Itabuna (BA) · Transferência externa. Inscrições até 08/03/2027. edital, p. 2.",
+  "Em qual deles você pode se inscrever?. O alerta grátis avisa antes de cada prazo, e o diagnóstico mostra quais combinam com o seu período. Ative o alerta grátis · link na bio. Confira sempre o edital oficial."
+ ],
+ "carrossel": true,
+ "usados": [
+  "a7c31a4afe95",
+  "6ee304459ed2",
+  "3efda2bccfd0",
+  "61997b8db9d5",
+  "ed79a82f4a6f",
+  "94290cc1c67f",
+  "39c910ec7b14",
+  "d035a73eafa5",
+  "b12c262ed876",
+  "1a2ac4350e80",
+  "cdd254117886",
+  "6ff70fc5f2f6",
+  "0a2094aa950f",
+  "f7c53a1e88e5",
+  "feff7846ca4d",
+  "304ad72107bb"
+ ],
+ "fatos": [
+  {
+   "faculdade": "UNIFIPA",
+   "edital": "a7c31a4afe95",
+   "campo": "inscricao_fim",
+   "pagina": "2"
+  },
+  {
+   "faculdade": "UniFAJ",
+   "edital": "6ee304459ed2",
+   "campo": "inscricao_fim",
+   "pagina": "1"
+  },
+  {
+   "faculdade": "IDOMED",
+   "edital": "3efda2bccfd0",
+   "campo": "inscricao_fim",
+   "pagina": "Anexo 1, p. 1"
+  },
+  {
+   "faculdade": "IDOMED",
+   "edital": "61997b8db9d5",
+   "campo": "inscricao_fim",
+   "pagina": "Anexo 1, p. 1"
+  },
+  {
+   "faculdade": "IDOMED Città",
+   "edital": "ed79a82f4a6f",
+   "campo": "inscricao_fim",
+   "pagina": "Anexo 1, p. 1"
+  },
+  {
+   "faculdade": "IDOMED Vista Carioca",
+   "edital": "94290cc1c67f",
+   "campo": "inscricao_fim",
+   "pagina": "Anexo 1, p. 1"
+  },
+  {
+   "faculdade": "UNIP",
+   "edital": "39c910ec7b14",
+   "campo": "inscricao_fim",
+   "pagina": "2"
+  },
+  {
+   "faculdade": "UNIP",
+   "edital": "d035a73eafa5",
+   "campo": "inscricao_fim",
+   "pagina": "2"
+  },
+  {
+   "faculdade": "UNIP",
+   "edital": "b12c262ed876",
+   "campo": "inscricao_fim",
+   "pagina": "2"
+  },
+  {
+   "faculdade": "UNIP",
+   "edital": "1a2ac4350e80",
+   "campo": "inscricao_fim",
+   "pagina": "2"
+  },
+  {
+   "faculdade": "Integrado",
+   "edital": "cdd254117886",
+   "campo": "inscricao_fim",
+   "pagina": "2"
+  },
+  {
+   "faculdade": "IDOMED",
+   "edital": "6ff70fc5f2f6",
+   "campo": "inscricao_fim",
+   "pagina": "Anexo 1, p. 1"
+  },
+  {
+   "faculdade": "IDOMED",
+   "edital": "0a2094aa950f",
+   "campo": "inscricao_fim",
+   "pagina": "Anexo 1, p. 1"
+  },
+  {
+   "faculdade": "IDOMED Città",
+   "edital": "f7c53a1e88e5",
+   "campo": "inscricao_fim",
+   "pagina": "Anexo 1, p. 1"
+  },
+  {
+   "faculdade": "IDOMED Vista Carioca",
+   "edital": "feff7846ca4d",
+   "campo": "inscricao_fim",
+   "pagina": "Anexo 1, p. 1"
+  },
+  {
+   "faculdade": "UNEX",
+   "edital": "304ad72107bb",
+   "campo": "inscricao_fim",
+   "pagina": "2"
+  }
+ ],
+ "textos": [
+  "RADAR DA SEMANA\nEstes 16 editais de\nMedicina têm\ninscrição aberta\nDados conferidos no edital oficial, em ordem de\nprazo. Por estado: SP: 6 · BA: 5 · RJ: 4 · PR: 1.\nArraste e veja →",
+  "FECHA PRIMEIRO\nCentro Universitário Padre Albino\n(UNIFIPA/FAMECA)\nCatanduva (SP) · Transferência externa\nInscrições até 09/12/2026\nedital, p. 2\nCentro Universitário de Jaguariúna\n(UniFAJ)\nJaguariúna (SP) · Transferência externa\nInscrições até 10/12/2026\nedital, p. 1",
+  "DEPOIS, EM ORDEM DE PRAZO\nEstácio IDOMED – Alagoinhas\nAlagoinhas (BA) · Para quem estuda no exterior\nedital, Anexo 1, p. 1\nInscrições até 14/01/2027\nEstácio IDOMED – Juazeiro\nJuazeiro (BA) · Para quem estuda no exterior\nedital, Anexo 1, p. 1\nInscrições até 14/01/2027",
+  "DEPOIS, EM ORDEM DE PRAZO\nEstácio IDOMED – Città\nRio de Janeiro (RJ) · Para quem estuda no exterior\nedital, Anexo 1, p. 1\nInscrições até 14/01/2027\nEstácio IDOMED – Vista Carioca\nRio de Janeiro (RJ) · Para quem estuda no exterior\nedital, Anexo 1, p. 1\nInscrições até 14/01/2027",
+  "DEPOIS, EM ORDEM DE PRAZO\nUniversidade Paulista (UNIP) – Câmpus\nCampinas\nCampinas (SP) · Transferência externa\nInscrições até 12/02/2027\nedital, p. 2\nUniversidade Paulista (UNIP) – Câmpus\nAlphaville (Santana de Parnaíba)\nSantana de Parnaíba (SP) · Transferência externa\nInscrições até 12/02/2027\nedital, p. 2",
+  "DEPOIS, EM ORDEM DE PRAZO\nUniversidade Paulista (UNIP) – Câmpus\nSão José do Rio Pardo\nSão José do Rio Pardo (SP) · Transferência externa\nInscrições até 12/02/2027\nedital, p. 2\nUniversidade Paulista (UNIP) – Câmpus\nSorocaba\nSorocaba (SP) · Transferência externa\nInscrições até 12/02/2027\nedital, p. 2",
+  "DEPOIS, EM ORDEM DE PRAZO\nCentro Universitário Integrado – Campo\nMourão\nCampo Mourão (PR) · Transferência externa\nInscrições até 01/03/2027\nedital, p. 2\nEstácio IDOMED – Alagoinhas\nAlagoinhas (BA) · Transferência externa\nedital, Anexo 1, p. 1\nInscrições até 08/03/2027",
+  "DEPOIS, EM ORDEM DE PRAZO\nEstácio IDOMED – Juazeiro\nJuazeiro (BA) · Transferência externa\nedital, Anexo 1, p. 1\nInscrições até 08/03/2027\nEstácio IDOMED – Città\nRio de Janeiro (RJ) · Transferência externa\nedital, Anexo 1, p. 1\nInscrições até 08/03/2027",
+  "DEPOIS, EM ORDEM DE PRAZO\nEstácio IDOMED – Vista Carioca\nRio de Janeiro (RJ) · Transferência externa\nedital, Anexo 1, p. 1\nInscrições até 08/03/2027\nFaculdade de Excelência (UNEX) –\nItabuna\nItabuna (BA) · Transferência externa\nInscrições até 08/03/2027\nedital, p. 2",
+  "Em qual deles você\npode se inscrever?\nO alerta grátis avisa antes de cada prazo, e o\ndiagnóstico mostra quais combinam com o seu\nperíodo.\nAtive o alerta grátis · link na bio\nConfira sempre o edital oficial.\ntransfermed.com.br"
+ ],
+ "telas": [
+  {
+   "tipo": "capa",
+   "cor": "agua",
+   "kicker": "Radar da semana",
+   "titulo": "Estes 16 editais de Medicina têm inscrição aberta",
+   "apoio": "Dados conferidos no edital oficial, em ordem de prazo. Por estado: SP: 6 · BA: 5 · RJ: 4 · PR: 1.",
+   "botao": "Arraste e veja →"
+  },
+  {
+   "tipo": "cartoes",
+   "cor": "agua",
+   "kicker": "Fecha primeiro",
+   "cartoes": [
+    {
+     "nome": "Centro Universitário Padre Albino (UNIFIPA/FAMECA)",
+     "detalhe": "Catanduva (SP) · Transferência externa",
+     "prazo": "Inscrições até 09/12/2026",
+     "fonte": "edital, p. 2"
+    },
+    {
+     "nome": "Centro Universitário de Jaguariúna (UniFAJ)",
+     "detalhe": "Jaguariúna (SP) · Transferência externa",
+     "prazo": "Inscrições até 10/12/2026",
+     "fonte": "edital, p. 1"
+    }
+   ]
+  },
+  {
+   "tipo": "cartoes",
+   "cor": "agua",
+   "kicker": "Depois, em ordem de prazo",
+   "cartoes": [
+    {
+     "nome": "Estácio IDOMED – Alagoinhas",
+     "detalhe": "Alagoinhas (BA) · Para quem estuda no exterior",
+     "prazo": "Inscrições até 14/01/2027",
+     "fonte": "edital, Anexo 1, p. 1"
+    },
+    {
+     "nome": "Estácio IDOMED – Juazeiro",
+     "detalhe": "Juazeiro (BA) · Para quem estuda no exterior",
+     "prazo": "Inscrições até 14/01/2027",
+     "fonte": "edital, Anexo 1, p. 1"
+    }
+   ]
+  },
+  {
+   "tipo": "cartoes",
+   "cor": "agua",
+   "kicker": "Depois, em ordem de prazo",
+   "cartoes": [
+    {
+     "nome": "Estácio IDOMED – Città",
+     "detalhe": "Rio de Janeiro (RJ) · Para quem estuda no exterior",
+     "prazo": "Inscrições até 14/01/2027",
+     "fonte": "edital, Anexo 1, p. 1"
+    },
+    {
+     "nome": "Estácio IDOMED – Vista Carioca",
+     "detalhe": "Rio de Janeiro (RJ) · Para quem estuda no exterior",
+     "prazo": "Inscrições até 14/01/2027",
+     "fonte": "edital, Anexo 1, p. 1"
+    }
+   ]
+  },
+  {
+   "tipo": "cartoes",
+   "cor": "agua",
+   "kicker": "Depois, em ordem de prazo",
+   "cartoes": [
+    {
+     "nome": "Universidade Paulista (UNIP) – Câmpus Campinas",
+     "detalhe": "Campinas (SP) · Transferência externa",
+     "prazo": "Inscrições até 12/02/2027",
+     "fonte": "edital, p. 2"
+    },
+    {
+     "nome": "Universidade Paulista (UNIP) – Câmpus Alphaville (Santana de Parnaíba)",
+     "detalhe": "Santana de Parnaíba (SP) · Transferência externa",
+     "prazo": "Inscrições até 12/02/2027",
+     "fonte": "edital, p. 2"
+    }
+   ]
+  },
+  {
+   "tipo": "cartoes",
+   "cor": "agua",
+   "kicker": "Depois, em ordem de prazo",
+   "cartoes": [
+    {
+     "nome": "Universidade Paulista (UNIP) – Câmpus São José do Rio Pardo",
+     "detalhe": "São José do Rio Pardo (SP) · Transferência externa",
+     "prazo": "Inscrições até 12/02/2027",
+     "fonte": "edital, p. 2"
+    },
+    {
+     "nome": "Universidade Paulista (UNIP) – Câmpus Sorocaba",
+     "detalhe": "Sorocaba (SP) · Transferência externa",
+     "prazo": "Inscrições até 12/02/2027",
+     "fonte": "edital, p. 2"
+    }
+   ]
+  },
+  {
+   "tipo": "cartoes",
+   "cor": "agua",
+   "kicker": "Depois, em ordem de prazo",
+   "cartoes": [
+    {
+     "nome": "Centro Universitário Integrado – Campo Mourão",
+     "detalhe": "Campo Mourão (PR) · Transferência externa",
+     "prazo": "Inscrições até 01/03/2027",
+     "fonte": "edital, p. 2"
+    },
+    {
+     "nome": "Estácio IDOMED – Alagoinhas",
+     "detalhe": "Alagoinhas (BA) · Transferência externa",
+     "prazo": "Inscrições até 08/03/2027",
+     "fonte": "edital, Anexo 1, p. 1"
+    }
+   ]
+  },
+  {
+   "tipo": "cartoes",
+   "cor": "agua",
+   "kicker": "Depois, em ordem de prazo",
+   "cartoes": [
+    {
+     "nome": "Estácio IDOMED – Juazeiro",
+     "detalhe": "Juazeiro (BA) · Transferência externa",
+     "prazo": "Inscrições até 08/03/2027",
+     "fonte": "edital, Anexo 1, p. 1"
+    },
+    {
+     "nome": "Estácio IDOMED – Città",
+     "detalhe": "Rio de Janeiro (RJ) · Transferência externa",
+     "prazo": "Inscrições até 08/03/2027",
+     "fonte": "edital, Anexo 1, p. 1"
+    }
+   ]
+  },
+  {
+   "tipo": "cartoes",
+   "cor": "agua",
+   "kicker": "Depois, em ordem de prazo",
+   "cartoes": [
+    {
+     "nome": "Estácio IDOMED – Vista Carioca",
+     "detalhe": "Rio de Janeiro (RJ) · Transferência externa",
+     "prazo": "Inscrições até 08/03/2027",
+     "fonte": "edital, Anexo 1, p. 1"
+    },
+    {
+     "nome": "Faculdade de Excelência (UNEX) – Itabuna",
+     "detalhe": "Itabuna (BA) · Transferência externa",
+     "prazo": "Inscrições até 08/03/2027",
+     "fonte": "edital, p. 2"
+    }
+   ]
+  },
+  {
+   "tipo": "chamada",
+   "titulo": "Em qual deles você pode se inscrever?",
+   "apoio": "O alerta grátis avisa antes de cada prazo, e o diagnóstico mostra quais combinam com o seu período.",
+   "botao": "Ative o alerta grátis · link na bio",
+   "rodape": "Confira sempre o edital oficial."
+  }
+ ],
+ "gancho": "Estes 16 editais de Medicina têm inscrição aberta",
+ "nota": "",
+ "gerado_em": "2026-12-06T12:55:31-03:00"
+}
