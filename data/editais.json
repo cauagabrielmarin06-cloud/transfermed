@@ -2399,7 +2399,7 @@
     "tipo": "particular",
     "lat": -22.2964,
     "lon": -48.5578,
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "data_resultado": "2026-12-14",
     "data_matricula": "2026-12-14",
     "data_matricula_fim": "2026-12-17",
@@ -2552,7 +2552,7 @@
     "tipo": "particular",
     "lat": -22.2964,
     "lon": -48.5578,
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "conferir_campos": {
       "vagas": "O quadro de vagas do edital escreve \"3 (duas Vagas)\" para a transferência de curso da área da saúde ou portador de diploma (p. 1, item 2.1, a): o número e o texto não batem. Confirme com a faculdade."
     },
@@ -2618,7 +2618,7 @@
     "tipo": "particular",
     "lat": -23.9935,
     "lon": -46.2564,
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "data_resultado": "2026-12-14",
     "data_matricula": "2026-12-14",
     "data_matricula_fim": "2026-12-17"
@@ -2666,7 +2666,7 @@
     "tipo": "particular",
     "lat": -23.9935,
     "lon": -46.2564,
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "conferir_campos": {
       "vagas": "O quadro de vagas do edital escreve \"3 (duas Vagas)\" para a transferência de curso da área da saúde ou portador de diploma (p. 2, item 2.1, b): o número e o texto não batem. Confirme com a faculdade."
     },
