@@ -951,7 +951,7 @@
     "tipo": "pública estadual",
     "lat": -23.4205,
     "lon": -51.9333,
-    "situacao": "em breve"
+    "situacao": "aberto"
   },
   {
     "id": "39c910ec7b14",
@@ -2214,7 +2214,7 @@
     "tipo": "particular",
     "lat": -23.0816,
     "lon": -47.2101,
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "taxa_inscricao": 200.0,
     "quem_pode": "Aluno de Medicina de instituição brasileira que tenha concluído os períodos anteriores ao semestre pretendido; de instituição estrangeira reconhecida no país de origem, nas mesmas condições; e portador de diploma de bacharelado da área da Saúde, só para o 3º semestre",
     "exclui_quem_ja_transferiu": null,
@@ -2300,7 +2300,7 @@
     "tipo": "filantrópica",
     "lat": -21.1314,
     "lon": -48.9772,
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "data_resultado": "2027-01-22",
     "matricula_texto": "no prazo do edital de convocação, publicado em unifipa.com.br",
     "documentos": [
@@ -2348,7 +2348,7 @@
     "tipo": "particular",
     "lat": -23.0816,
     "lon": -47.2101,
-    "situacao": "aberto"
+    "situacao": "encerrado"
   },
   {
     "id": "0bfe52b7ab9f",
