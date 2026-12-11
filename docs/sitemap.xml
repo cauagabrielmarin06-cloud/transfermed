@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.transfermed.com.br/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://www.transfermed.com.br/editais/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://www.transfermed.com.br/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://www.transfermed.com.br/editais/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://www.transfermed.com.br/exterior/</loc><lastmod>2026-11-12</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/diagnostico/</loc><lastmod>2026-10-28</lastmod><changefreq>monthly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/sobre/</loc><lastmod>2026-10-28</lastmod><changefreq>monthly</changefreq></url>
@@ -9,9 +9,9 @@
   <url><loc>https://www.transfermed.com.br/privacidade/</loc><lastmod>2026-11-09</lastmod><changefreq>monthly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/estado/sp/</loc><lastmod>2026-11-19</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://www.transfermed.com.br/estado/mg/</loc><lastmod>2026-11-12</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://www.transfermed.com.br/estado/ba/</loc><lastmod>2026-11-28</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://www.transfermed.com.br/estado/ba/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://www.transfermed.com.br/estado/rj/</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://www.transfermed.com.br/estado/pr/</loc><lastmod>2026-11-17</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://www.transfermed.com.br/estado/pr/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://www.transfermed.com.br/estado/ms/</loc><lastmod>2026-11-12</lastmod><changefreq>daily</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/ub-fernandopolis/</loc><lastmod>2026-11-02</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/famerp/</loc><lastmod>2026-10-24</lastmod><changefreq>weekly</changefreq></url>
@@ -48,7 +48,7 @@
   <url><loc>https://www.transfermed.com.br/faculdade/unex-feira/</loc><lastmod>2026-10-30</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/unex-vca/</loc><lastmod>2026-10-30</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/unex-jequie/</loc><lastmod>2026-10-30</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://www.transfermed.com.br/faculdade/unime/</loc><lastmod>2026-10-29</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://www.transfermed.com.br/faculdade/unime/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/idomed-ribeirao/</loc><lastmod>2026-10-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/idomed-alagoinhas/</loc><lastmod>2026-10-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/idomed-juazeiro/</loc><lastmod>2026-10-29</lastmod><changefreq>weekly</changefreq></url>
@@ -222,7 +222,7 @@
   <url><loc>https://www.transfermed.com.br/faculdade/uel-londrina/</loc><lastmod>2026-11-01</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/pucpr-londrina/</loc><lastmod>2026-11-01</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/pucpr-curitiba/</loc><lastmod>2026-11-01</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://www.transfermed.com.br/faculdade/uem-maringa/</loc><lastmod>2026-11-17</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://www.transfermed.com.br/faculdade/uem-maringa/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/fempar-curitiba/</loc><lastmod>2026-11-01</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/unipar-umuarama/</loc><lastmod>2026-11-01</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/ufpr-curitiba/</loc><lastmod>2026-11-01</lastmod><changefreq>weekly</changefreq></url>
@@ -231,7 +231,7 @@
   <url><loc>https://www.transfermed.com.br/faculdade/unioeste-francisco-beltrao/</loc><lastmod>2026-11-01</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/uepg-ponta-grossa/</loc><lastmod>2026-11-01</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/up-curitiba/</loc><lastmod>2026-11-01</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://www.transfermed.com.br/faculdade/integrado-campo-mourao/</loc><lastmod>2026-11-01</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://www.transfermed.com.br/faculdade/integrado-campo-mourao/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/unicesumar-maringa/</loc><lastmod>2026-11-11</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/fag-cascavel/</loc><lastmod>2026-11-01</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://www.transfermed.com.br/faculdade/uninga-maringa/</loc><lastmod>2026-11-17</lastmod><changefreq>weekly</changefreq></url>

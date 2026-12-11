@@ -394,7 +394,8 @@
       "https://selecao.econrio.com.br/modulo/arquivos/26163/inscricao/edital/26163_-_edital_te_estrangeiras_prova_-_2027.1_retificado_06112026.pdf",
       "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_edital_te_nacional_idomed_(documentacao)_-_2027.1_-_retificado_13112026.pdf",
       "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_4%C2%AA_retificacao_do_edital.pdf",
-      "https://selecao.econrio.com.br/modulo/arquivos/26163/inscricao/edital/26163_-_edital_te_estrangeiras_prova_-_2027.1_retificado_13112026.pdf"
+      "https://selecao.econrio.com.br/modulo/arquivos/26163/inscricao/edital/26163_-_edital_te_estrangeiras_prova_-_2027.1_retificado_13112026.pdf",
+      "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_anexo_2_-_quadro_de_vagas_te_2027.1_-_retificado_03122026.pdf"
     ],
     "numero_edital": "Edital Unificado Transferência Externa IDOMED 2027.1 – IES nacionais (Documentação)",
     "inscricao_inicio": "2026-08-27",
@@ -438,7 +439,7 @@
         "vagas": 1
       }
     ],
-    "observacao": "Lido na versão do edital retificada em 07/10/2026 (já inclui a 1ª e a 2ª retificação). Datas do Anexo 1 (retificado em 02/09/2026); vagas do Anexo 2 e do Anexo 5 (quadro por período). Retificação publicada em 2026-11-07: confira as mudanças. Retificação publicada em 2026-11-14: confira as mudanças.",
+    "observacao": "Lido na versão do edital retificada em 07/10/2026 (já inclui a 1ª e a 2ª retificação). Datas do Anexo 1 (retificado em 02/09/2026); vagas do Anexo 2 e do Anexo 5 (quadro por período). Retificação publicada em 2026-11-07: confira as mudanças. Retificação publicada em 2026-11-14: confira as mudanças. Retificação publicada em 2026-12-11: confira as mudanças.",
     "id": "fd97a5e07a28",
     "instituicao": "Estácio IDOMED – Ribeirão Preto",
     "cidade_uf": "Ribeirão Preto/SP",
@@ -454,7 +455,7 @@
     "resultado_texto": "à medida que a documentação é analisada, de 28/09/2026 a 09/03/2027 (após 18h)",
     "matricula_texto": "a partir de 28/09/2026, com chamadas semanais, até as vagas acabarem",
     "conferir_campos": {
-      "edital": "Retificação publicada em 2026-11-14: confira as mudanças."
+      "edital": "Retificação publicada em 2026-12-11: confira as mudanças."
     },
     "versoes": [
       {
@@ -497,6 +498,35 @@
               "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_edital_te_nacional_idomed_(documentacao)_-_2027.1_-_retificado_13112026.pdf",
               "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_4%C2%AA_retificacao_do_edital.pdf",
               "https://selecao.econrio.com.br/modulo/arquivos/26163/inscricao/edital/26163_-_edital_te_estrangeiras_prova_-_2027.1_retificado_13112026.pdf"
+            ]
+          ]
+        }
+      },
+      {
+        "em": "2026-12-11",
+        "motivo": "reconferência",
+        "mudou": {
+          "retificacoes": [
+            [
+              "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_1%C2%AA_retificacao_do_edital.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_2%C2%AA_retificacao_do_edital.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_edital_te_nacional_idomed_(documentacao)_-_2027.1_-_retificado_06112026.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_3%C2%AA_retificacao_do_edital.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26163/inscricao/edital/26163_-_edital_te_estrangeiras_prova_-_2027.1_retificado_06112026.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_edital_te_nacional_idomed_(documentacao)_-_2027.1_-_retificado_13112026.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_4%C2%AA_retificacao_do_edital.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26163/inscricao/edital/26163_-_edital_te_estrangeiras_prova_-_2027.1_retificado_13112026.pdf"
+            ],
+            [
+              "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_1%C2%AA_retificacao_do_edital.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_2%C2%AA_retificacao_do_edital.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_edital_te_nacional_idomed_(documentacao)_-_2027.1_-_retificado_06112026.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_3%C2%AA_retificacao_do_edital.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26163/inscricao/edital/26163_-_edital_te_estrangeiras_prova_-_2027.1_retificado_06112026.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_edital_te_nacional_idomed_(documentacao)_-_2027.1_-_retificado_13112026.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_4%C2%AA_retificacao_do_edital.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26163/inscricao/edital/26163_-_edital_te_estrangeiras_prova_-_2027.1_retificado_13112026.pdf",
+              "https://selecao.econrio.com.br/modulo/arquivos/26162/inscricao/edital/26162_-_anexo_2_-_quadro_de_vagas_te_2027.1_-_retificado_03122026.pdf"
             ]
           ]
         }
@@ -916,6 +946,42 @@
     "situacao": "aberto"
   },
   {
+    "id": "d34827f81539",
+    "faculdade_id": "integrado-campo-mourao",
+    "url_edital": "https://storage.googleapis.com/cms-site-integrado-hml/Edital_022_2026_Seletivo_Medicina_2027_1_PD_TE_TI_docx_1_aa0d86791d_8404883e3f/Edital_022_2026_Seletivo_Medicina_2027_1_PD_TE_TI_docx_1_aa0d86791d_8404883e3f.pdf",
+    "modalidade": "interna",
+    "semestre_ingresso": "2027.1",
+    "inscricao_inicio": "2026-08-17",
+    "inscricao_fim": "2027-03-01",
+    "criterio_selecao": "análise de histórico/documentos",
+    "vagas_texto": [
+      "1.1 Serão disponibilizadas 15 (quinze) vagas totais para o processo seletivo de transferência externa,",
+      "1.2 O preenchimento das vagas será realizado por meio de análise curricular (caráter eliminatório),",
+      "1.3    A destinação das possíveis vagas que se tornarem disponíveis serão ofertadas para os seguintes perfis",
+      "vaga até o 6º período, respeitado o resultado da análise curricular.",
+      "2.6 O período de inscrição poderá ser prorrogado, em caso de existência de vagas.",
+      "5.1 As 15 (quinze) vagas previstas neste Edital serão preenchidas conforme a disponibilidade de vagas"
+    ],
+    "evidencias": {
+      "semestre_ingresso": 1,
+      "inscricao_inicio": 2,
+      "inscricao_fim": 2,
+      "criterio_selecao": 1,
+      "vagas_texto": 1
+    },
+    "fonte_dados": "regras",
+    "status": "conferir",
+    "atualizado_em": "2026-12-11",
+    "detectado_em": "2026-12-11",
+    "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF.",
+    "instituicao": "Centro Universitário Integrado – Campo Mourão",
+    "cidade_uf": "Campo Mourão/PR",
+    "tipo": "particular",
+    "lat": -24.0463,
+    "lon": -52.378,
+    "situacao": "aberto"
+  },
+  {
     "id": "2543710b2f89",
     "faculdade_id": "uem-maringa",
     "url_edital": "https://daa.uem.br/editais-e-portarias/editais-e-portarias-2026/edital_115-2026-daa_-_processos_especiais_de_ingresso_2027_assinado.pdf",
@@ -945,6 +1011,44 @@
     "status": "conferir",
     "atualizado_em": "2026-11-17",
     "detectado_em": "2026-11-17",
+    "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF.",
+    "instituicao": "Universidade Estadual de Maringá (UEM)",
+    "cidade_uf": "Maringá/PR",
+    "tipo": "pública estadual",
+    "lat": -23.4205,
+    "lon": -51.9333,
+    "situacao": "aberto"
+  },
+  {
+    "id": "1f9087fd0e3f",
+    "faculdade_id": "uem-maringa",
+    "url_edital": "https://daa.uem.br/editais-e-portarias/editais-e-portarias-2026/edital-115-2026-daa-2a-republicacao-processos-especiais-de-ingresso-2027.pdf",
+    "modalidade": "interna",
+    "inscricao_inicio": "2026-12-10",
+    "inscricao_fim": "2027-02-22",
+    "taxa_inscricao": 80.0,
+    "criterio_selecao": "prova, média do histórico",
+    "aceita_curso_exterior": false,
+    "vagas_texto": [
+      "Publicação do Edital e Divulgação das Vagas   Até 16/11/2026",
+      "2.4  Caso surjam novas vagas entre a publicação deste edital e o início das aulas do ano letivo de",
+      "2.14  Os processos de ingresso nos cursos de graduação, com o número de vagas, seguirão a",
+      "3. NÚMERO DE VAGAS",
+      "3.1 O Número de vagas disponíveis para o Processo Especial de Ingresso para cada curso, turno,",
+      "3.2 As vagas ofertadas para os cursos que a partir da 2ª série se ramificam em mais de uma"
+    ],
+    "evidencias": {
+      "inscricao_inicio": 2,
+      "inscricao_fim": 2,
+      "taxa_inscricao": 11,
+      "criterio_selecao": 1,
+      "aceita_curso_exterior": 13,
+      "vagas_texto": 2
+    },
+    "fonte_dados": "regras",
+    "status": "conferir",
+    "atualizado_em": "2026-12-11",
+    "detectado_em": "2026-12-11",
     "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF.",
     "instituicao": "Universidade Estadual de Maringá (UEM)",
     "cidade_uf": "Maringá/PR",
@@ -1543,6 +1647,42 @@
     "lat": -22.4059,
     "lon": -43.6686,
     "situacao": "em breve"
+  },
+  {
+    "id": "8cd3c3caef6c",
+    "faculdade_id": "unime",
+    "url_edital": "https://selecao.econrio.com.br/modulo/arquivos/26274/inscricao/edital/26274_-_edital_2%C2%AA_onda_-__pd_e_te_-_medicina_-_unime_27.1_v1.pdf",
+    "modalidade": "externa",
+    "semestre_ingresso": "2027.1",
+    "inscricao_inicio": "2026-12-09",
+    "inscricao_fim": "2027-01-18",
+    "taxa_inscricao": 350.0,
+    "vagas_texto": [
+      "1.2 Este Processo Seletivo visa o provimento de 8 (oito) vagas totais, sendo 5 (cinco) vagas para",
+      "fins de Transferência Externa e de 3 (três) vagas para fins de Portador de Diploma.",
+      "1. CURSO, VAGAS E TURNO OFERECIDO",
+      "1.1 Serão oferecidas 8 (oito) vagas, conforme apresentado a seguir:",
+      "2.5 O número de vagas oferecidas neste processo seletivo poderá sofrer alteração em função de",
+      "3.1 Poderão concorrer às vagas previstas neste Edital os candidatos que atenderem ao seguinte"
+    ],
+    "evidencias": {
+      "semestre_ingresso": 1,
+      "inscricao_inicio": 2,
+      "inscricao_fim": 2,
+      "taxa_inscricao": 4,
+      "vagas_texto": 1
+    },
+    "fonte_dados": "regras",
+    "status": "conferir",
+    "atualizado_em": "2026-12-11",
+    "detectado_em": "2026-12-11",
+    "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF.",
+    "instituicao": "Centro Universitário Unime",
+    "cidade_uf": "Lauro de Freitas/BA",
+    "tipo": "particular",
+    "lat": -12.8978,
+    "lon": -38.3271,
+    "situacao": "aberto"
   },
   {
     "id": "bc50c19a4762",
@@ -2393,7 +2533,7 @@
     "taxa_inscricao": 200.0,
     "criterio_selecao": "análise do histórico e planos de ensino + prova on-line (60 questões)",
     "exclui_quem_ja_transferiu": null,
-    "status": "ok",
+    "status": "conferir",
     "instituicao": "Universidade do Oeste Paulista (UNOESTE) – Campus Jaú",
     "cidade_uf": "Jaú/SP",
     "tipo": "particular",
@@ -2507,7 +2647,11 @@
       ],
       "aviso": "Na matrícula, leve os originais e as cópias legíveis em tamanho ofício, uma folha por documento, sem usar o verso (p. 7, item 10.1). Quem não cumprir todos os requisitos da matrícula perde a vaga (p. 7 e 8, item 10.6)."
     },
-    "matricula_texto": "de 14 a 17/12/2026, das 8h às 18h, na Secretaria do campus (Jaú ou Guarujá)"
+    "matricula_texto": "de 14 a 17/12/2026, das 8h às 18h, na Secretaria do campus (Jaú ou Guarujá)",
+    "observacao": "O PDF mudou em 2026-12-11 (possível retificação).",
+    "conferir_campos": {
+      "edital": "O PDF mudou em 2026-12-11 (possível retificação)."
+    }
   },
   {
     "id": "c396ff22dfa7",
@@ -2538,7 +2682,7 @@
       "criterio_selecao": "2-4"
     },
     "status": "conferir",
-    "observacao": "O edital escreve '3 (duas Vagas)' para esta modalidade, então não mostramos o número: confirme com a UNOESTE. Vale para quem faz outro curso da saúde em outra faculdade ou já é formado na área.",
+    "observacao": "O edital escreve '3 (duas Vagas)' para esta modalidade, então não mostramos o número: confirme com a UNOESTE. Vale para quem faz outro curso da saúde em outra faculdade ou já é formado na área. O PDF mudou em 2026-12-11 (possível retificação).",
     "numero_edital": "Portaria Reitoria UNOESTE 24/2026",
     "semestre_ingresso": "2027.1",
     "inscricao_inicio": "2026-08-31",
@@ -2554,7 +2698,8 @@
     "lon": -48.5578,
     "situacao": "encerrado",
     "conferir_campos": {
-      "vagas": "O quadro de vagas do edital escreve \"3 (duas Vagas)\" para a transferência de curso da área da saúde ou portador de diploma (p. 1, item 2.1, a): o número e o texto não batem. Confirme com a faculdade."
+      "vagas": "O quadro de vagas do edital escreve \"3 (duas Vagas)\" para a transferência de curso da área da saúde ou portador de diploma (p. 1, item 2.1, a): o número e o texto não batem. Confirme com a faculdade.",
+      "edital": "O PDF mudou em 2026-12-11 (possível retificação)."
     },
     "data_resultado": "2026-12-14",
     "data_matricula": "2026-12-14",
@@ -2612,7 +2757,7 @@
     "taxa_inscricao": 200.0,
     "criterio_selecao": "análise do histórico e planos de ensino + prova on-line (60 questões)",
     "exclui_quem_ja_transferiu": null,
-    "status": "ok",
+    "status": "conferir",
     "instituicao": "Universidade do Oeste Paulista (UNOESTE) – Campus Guarujá",
     "cidade_uf": "Guarujá/SP",
     "tipo": "particular",
@@ -2621,7 +2766,11 @@
     "situacao": "encerrado",
     "data_resultado": "2026-12-14",
     "data_matricula": "2026-12-14",
-    "data_matricula_fim": "2026-12-17"
+    "data_matricula_fim": "2026-12-17",
+    "observacao": "O PDF mudou em 2026-12-11 (possível retificação).",
+    "conferir_campos": {
+      "edital": "O PDF mudou em 2026-12-11 (possível retificação)."
+    }
   },
   {
     "id": "df64cb906f3f",
@@ -2652,7 +2801,7 @@
       "criterio_selecao": "2-4"
     },
     "status": "conferir",
-    "observacao": "O edital escreve '3 (duas Vagas)' para esta modalidade, então não mostramos o número: confirme com a UNOESTE. Vale para quem faz outro curso da saúde em outra faculdade ou já é formado na área.",
+    "observacao": "O edital escreve '3 (duas Vagas)' para esta modalidade, então não mostramos o número: confirme com a UNOESTE. Vale para quem faz outro curso da saúde em outra faculdade ou já é formado na área. O PDF mudou em 2026-12-11 (possível retificação).",
     "numero_edital": "Portaria Reitoria UNOESTE 24/2026",
     "semestre_ingresso": "2027.1",
     "inscricao_inicio": "2026-08-31",
@@ -2668,7 +2817,8 @@
     "lon": -46.2564,
     "situacao": "encerrado",
     "conferir_campos": {
-      "vagas": "O quadro de vagas do edital escreve \"3 (duas Vagas)\" para a transferência de curso da área da saúde ou portador de diploma (p. 2, item 2.1, b): o número e o texto não batem. Confirme com a faculdade."
+      "vagas": "O quadro de vagas do edital escreve \"3 (duas Vagas)\" para a transferência de curso da área da saúde ou portador de diploma (p. 2, item 2.1, b): o número e o texto não batem. Confirme com a faculdade.",
+      "edital": "O PDF mudou em 2026-12-11 (possível retificação)."
     },
     "data_resultado": "2026-12-14",
     "data_matricula": "2026-12-14",
@@ -9499,6 +9649,52 @@
     "conferido_em": "2026-10-24"
   },
   {
+    "id": "0fc49474d371",
+    "faculdade_id": "integrado-campo-mourao",
+    "url_edital": "https://storage.googleapis.com/cms-site-integrado/Edital_041_2025_Seletivo_Medicina_2026_1_TE_estrangeira_f1808aa752/Edital_041_2025_Seletivo_Medicina_2026_1_TE_estrangeira_f1808aa752.pdf",
+    "modalidade": "exterior",
+    "semestre_ingresso": "2026.1",
+    "inscricao_inicio": "2025-11-20",
+    "inscricao_fim": "2026-02-01",
+    "taxa_inscricao": 75.0,
+    "criterio_selecao": "análise de histórico/documentos",
+    "aceita_curso_exterior": true,
+    "vagas_texto": [
+      "1.1 Serão disponibilizadas 5 (cinco) vagas para o processo seletivo de transferência externa para o curso",
+      "1.2 O preenchimento das vagas será realizado por meio de análise curricular (caráter eliminatório),",
+      "1.3 A destinação das vagas será destinada a estudantes com matrícula ativa, trancada ou desistente em",
+      "2.7 O período de inscrição poderá ser prorrogado, em caso de existência de vagas.",
+      "7.1 As vagas de que trata o presente Edital serão aquelas disponibilizadas, a qualquer tempo, para início"
+    ],
+    "evidencias": {
+      "semestre_ingresso": 1,
+      "inscricao_inicio": 1,
+      "inscricao_fim": 1,
+      "taxa_inscricao": 1,
+      "criterio_selecao": 1,
+      "aceita_curso_exterior": 1,
+      "vagas_texto": 1
+    },
+    "fonte_dados": "regras",
+    "status": "conferir",
+    "atualizado_em": "2026-12-11",
+    "detectado_em": "2026-12-11",
+    "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF. Retificação publicada em 2026-12-11: confira as mudanças.",
+    "retificacoes": [
+      "https://storage.googleapis.com/cms-site-integrado/Edital_021_2025_Seletivo_Medicina_Macapa_2026_1_PD_TE_docx_cf080d4a3b/Edital_021_2025_Seletivo_Medicina_Macapa_2026_1_PD_TE_docx_cf080d4a3b.pdf",
+      "https://storage.googleapis.com/cms-site-integrado/Edital_021_2025_Seletivo_Medicina_Macapa_2026_1_PD_TE_44e5d5503c/Edital_021_2025_Seletivo_Medicina_Macapa_2026_1_PD_TE_44e5d5503c.pdf"
+    ],
+    "conferir_campos": {
+      "edital": "Retificação publicada em 2026-12-11: confira as mudanças."
+    },
+    "instituicao": "Centro Universitário Integrado – Campo Mourão",
+    "cidade_uf": "Campo Mourão/PR",
+    "tipo": "particular",
+    "lat": -24.0463,
+    "lon": -52.378,
+    "situacao": "encerrado"
+  },
+  {
     "id": "44a643f823e4",
     "faculdade_id": "facmais-ituiutaba",
     "url_edital": "https://vestibular.facmais.edu.br/medicina/wp-content/uploads/2026/01/Edital_Suplementar_no01_ao_Edital_no08_-Transferencia_Externa_Medicina_2026_1-_FacMais_assinado_2.pdf",
@@ -9645,6 +9841,44 @@
     "tipo": "municipal com mensalidade",
     "lat": -21.682,
     "lon": -51.0737,
+    "situacao": "encerrado"
+  },
+  {
+    "id": "79f3967c14da",
+    "faculdade_id": "integrado-campo-mourao",
+    "url_edital": "https://storage.googleapis.com/cms-site-integrado/Edital_021_2025_Seletivo_Medicina_Macapa_2026_1_PD_TE_9c0bfbfd76/Edital_021_2025_Seletivo_Medicina_Macapa_2026_1_PD_TE_9c0bfbfd76.pdf",
+    "modalidade": "externa",
+    "semestre_ingresso": "2026.1",
+    "inscricao_inicio": "2025-12-17",
+    "inscricao_fim": "2026-01-26",
+    "taxa_inscricao": 250.0,
+    "criterio_selecao": "prova, análise de histórico/documentos",
+    "vagas_texto": [
+      "1.2 A destinação das vagas que se tornarem disponíveis serão ofertadas para os seguintes perfis de",
+      "3.8  Se a quantidade de candidatos for inferior à quantidade de vagas disponíveis, a Instituição reserva-se o",
+      "6.5 As matrículas serão realizadas no período de 9 a 11 de fevereiro de 2026, conforme as vagas forem",
+      "7.1 As vagas de que trata o presente Edital serão aquelas disponibilizadas, a qualquer tempo, para início",
+      "7.2 Serão chamados os candidatos classificados que forem necessários para o preenchimento das vagas",
+      "7.3 Havendo vagas não preenchidas, serão chamados a ocupá-las, em chamadas subsequentes, os"
+    ],
+    "evidencias": {
+      "semestre_ingresso": 1,
+      "inscricao_inicio": 1,
+      "inscricao_fim": 7,
+      "taxa_inscricao": 2,
+      "criterio_selecao": 1,
+      "vagas_texto": 1
+    },
+    "fonte_dados": "regras",
+    "status": "conferir",
+    "atualizado_em": "2026-12-11",
+    "detectado_em": "2026-12-11",
+    "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF.",
+    "instituicao": "Centro Universitário Integrado – Campo Mourão",
+    "cidade_uf": "Campo Mourão/PR",
+    "tipo": "particular",
+    "lat": -24.0463,
+    "lon": -52.378,
     "situacao": "encerrado"
   },
   {
@@ -11498,6 +11732,48 @@
     "tipo": "pública estadual",
     "lat": -20.8113,
     "lon": -49.3758,
+    "situacao": "encerrado"
+  },
+  {
+    "id": "a788047249d9",
+    "faculdade_id": "integrado-campo-mourao",
+    "url_edital": "https://storage.googleapis.com/cms-site-integrado/Edital_028_2025_Seletivo_Medicina_2026_1_PD_TE_TI_docx_98fddb1c7c/Edital_028_2025_Seletivo_Medicina_2026_1_PD_TE_TI_docx_98fddb1c7c.pdf",
+    "modalidade": "interna",
+    "semestre_ingresso": "2026.1",
+    "inscricao_inicio": "2025-12-01",
+    "inscricao_fim": "2025-12-01",
+    "criterio_selecao": "análise de histórico/documentos",
+    "vagas_texto": [
+      "1.1 Serão disponibilizadas 40 (quarenta) vagas para o processo seletivo de transferência externa, interna e",
+      "1.2 O preenchimento das vagas será realizado por meio de análise curricular (caráter eliminatório),",
+      "1.3 A destinação das possíveis vagas que se tornarem disponíveis serão ofertadas para os seguintes perfis",
+      "2.6 O período de inscrição poderá ser prorrogado, em caso de existência de vagas.",
+      "7.1 As vagas de que trata o presente Edital serão aquelas disponibilizadas, a qualquer tempo, para início"
+    ],
+    "evidencias": {
+      "semestre_ingresso": 1,
+      "inscricao_inicio": 2,
+      "inscricao_fim": 2,
+      "criterio_selecao": 1,
+      "vagas_texto": 1
+    },
+    "fonte_dados": "regras",
+    "status": "conferir",
+    "atualizado_em": "2026-12-11",
+    "detectado_em": "2026-12-11",
+    "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF. Retificação publicada em 2026-12-11: confira as mudanças.",
+    "retificacoes": [
+      "https://storage.googleapis.com/cms-site-integrado/Edital_021_2025_Seletivo_Medicina_Macapa_2026_1_PD_TE_docx_cf080d4a3b/Edital_021_2025_Seletivo_Medicina_Macapa_2026_1_PD_TE_docx_cf080d4a3b.pdf",
+      "https://storage.googleapis.com/cms-site-integrado/Edital_021_2025_Seletivo_Medicina_Macapa_2026_1_PD_TE_44e5d5503c/Edital_021_2025_Seletivo_Medicina_Macapa_2026_1_PD_TE_44e5d5503c.pdf"
+    ],
+    "conferir_campos": {
+      "edital": "Retificação publicada em 2026-12-11: confira as mudanças."
+    },
+    "instituicao": "Centro Universitário Integrado – Campo Mourão",
+    "cidade_uf": "Campo Mourão/PR",
+    "tipo": "particular",
+    "lat": -24.0463,
+    "lon": -52.378,
     "situacao": "encerrado"
   },
   {
