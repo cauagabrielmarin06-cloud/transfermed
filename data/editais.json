@@ -2136,7 +2136,7 @@
     "tipo": "particular",
     "lat": -22.7037,
     "lon": -46.9851,
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "conferir_campos": {
       "semestre_ingresso": "O edital não diz o semestre letivo de ingresso (a data do edital é 04/11/2026 e o número é VR-MED-27-003, p. 1). Confirme com a UniFAJ.",
       "documentos": "O edital pede os documentos no ato da matrícula (p. 8, item 11.3) e também diz que a documentação exigida deve ser entregue em até 30 dias após a efetivação da matrícula (p. 2, item 4.6). Confirme com a UniFAJ."
