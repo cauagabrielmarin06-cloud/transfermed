@@ -310,7 +310,7 @@ class RoboComPadrao(unittest.TestCase):
             for i, sl in enumerate(r["slides"], 1):
                 texto = " ".join(sl.textos)
                 if ck.DADO_NA_TELA.search(texto):
-                    self.assertRegex(texto, r"Fonte|edital, (regra )?p\.", (f.__name__, i))
+                    self.assertRegex(texto, r"Fonte|edital, (Anexo \d+, )?(regra )?p\.", (f.__name__, i))   # "edital, Anexo 1, p. 1" (IDOMED exterior, 10/12/2026)
                     self.assertTrue(ck.FONTE_NA_TELA.search(texto), (f.__name__, i))
         self.assertGreaterEqual(passou, 4)
 

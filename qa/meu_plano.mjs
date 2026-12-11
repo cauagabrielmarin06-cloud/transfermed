@@ -4,7 +4,7 @@
 // - documentos de todos: só agrupa nome igual, mostra "pedem X de N" e o progresso é o MESMO do checklist de cada edital;
 // - comparar até 3 (colunas na ordem em que foram salvos, "conferir" como "conferir", sem cor de melhor/pior);
 // - cartão "Retificado em" com antes riscado e depois; convite de instalar só depois de salvar 1 edital, fechado não volta por 30 dias;
-// - lista vazia mostra os 3 que encerram primeiro; 375 e 1280 px sem rolagem horizontal; console limpo; medição só com contagens.
+// - lista vazia mostra os 3 que encerram primeiro (só "aberto": sem fluxo contínuo e sem edital que ainda não abriu, como o app.js; faltou isso e a Qualidade caiu em 08, 09 e 11/12); 375 e 1280 px sem rolagem horizontal; console limpo; medição só com contagens.
 // uso: (site em http://127.0.0.1:8765, ou BASE=<site no ar>)  node meu_plano.mjs
 import { chromium, webkit } from 'playwright';
 import { execFileSync } from 'node:child_process';
@@ -46,7 +46,7 @@ const dados = await sonda.p.evaluate(() => {
   const comConferir = vivos.find((e) => (e.conf || []).includes('data_prova') || (e.conf || []).includes('edital')) || null;
   const abertos = vivos.sort((x, y) => x.fim.localeCompare(y.fim));
   return { h, choque: choque && choque.map((e) => e.id), semChoque: comProva.slice(0, 3).map((e) => e.id), ret: comRet && comRet.id, conferir: comConferir && comConferir.id,
-    primeiros: abertos.filter((e) => !(e.conf || []).includes('edital') && !(e.conf || []).includes('inscricao_fim')).slice(0, 3).map((e) => e.id), todos: abertos.map((e) => e.id) };
+    primeiros: abertos.filter((e) => !e.fluxo && !(e.ini && h < e.ini) && !(e.conf || []).includes('edital') && !(e.conf || []).includes('inscricao_fim')).slice(0, 3).map((e) => e.id), todos: abertos.map((e) => e.id) };
 });
 await sonda.ctx.close();
 console.log('dados reais do dia:', JSON.stringify({ ...dados, todos: dados.todos.length }));
