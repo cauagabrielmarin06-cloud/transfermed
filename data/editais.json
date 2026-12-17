@@ -181,13 +181,14 @@
       "https://unex.edu.br/wp-content/uploads/2022/07/2°-Aditivo-do-edital-Processo-Seletivo-Por-transferencia-externa-Medicina-UNEX-2027.1.A.pdf",
       "https://unex.edu.br/wp-content/uploads/2022/07/Edital-1°processo-seletivo-por-Transferencia-Externa-Medicina-UNEX-2027.1-A-3.pdf",
       "https://unex.edu.br/wp-content/uploads/2026/11/4-Aditivo-Edital-Transferencia-Externa-Medicina-UNEX-2027.1.pdf",
-      "https://unex.edu.br/wp-content/uploads/2026/11/3-Aditivo-do-edital-Processo-Seletivo-Por-transferencia-externa-Medicina-UNEX-2027.1.pdf"
+      "https://unex.edu.br/wp-content/uploads/2026/11/3-Aditivo-do-edital-Processo-Seletivo-Por-transferencia-externa-Medicina-UNEX-2027.1.pdf",
+      "https://unex.edu.br/wp-content/uploads/2026/12/5°-Aditivo-do-edital-Processo-Seletivo-Por-transferencia-externa-Medicina-UNEX-2027.1.pdf"
     ],
     "resultado_texto": "1 dia útil depois da análise dos documentos (até 48 h, no site da UNEX)",
     "matricula_texto": "2 dias úteis depois do resultado",
-    "observacao": "Retificação publicada em 2026-11-24: confira as mudanças.",
+    "observacao": "Retificação publicada em 2026-11-24: confira as mudanças. Retificação publicada em 2026-12-17: confira as mudanças.",
     "conferir_campos": {
-      "edital": "Retificação publicada em 2026-11-24: confira as mudanças."
+      "edital": "Retificação publicada em 2026-12-17: confira as mudanças."
     },
     "versoes": [
       {
@@ -204,6 +205,27 @@
               "https://unex.edu.br/wp-content/uploads/2022/07/Edital-1°processo-seletivo-por-Transferencia-Externa-Medicina-UNEX-2027.1-A-3.pdf",
               "https://unex.edu.br/wp-content/uploads/2026/11/4-Aditivo-Edital-Transferencia-Externa-Medicina-UNEX-2027.1.pdf",
               "https://unex.edu.br/wp-content/uploads/2026/11/3-Aditivo-do-edital-Processo-Seletivo-Por-transferencia-externa-Medicina-UNEX-2027.1.pdf"
+            ]
+          ]
+        }
+      },
+      {
+        "em": "2026-12-17",
+        "motivo": "reconferência",
+        "mudou": {
+          "retificacoes": [
+            [
+              "https://unex.edu.br/wp-content/uploads/2022/07/2°-Aditivo-do-edital-Processo-Seletivo-Por-transferencia-externa-Medicina-UNEX-2027.1.A.pdf",
+              "https://unex.edu.br/wp-content/uploads/2022/07/Edital-1°processo-seletivo-por-Transferencia-Externa-Medicina-UNEX-2027.1-A-3.pdf",
+              "https://unex.edu.br/wp-content/uploads/2026/11/4-Aditivo-Edital-Transferencia-Externa-Medicina-UNEX-2027.1.pdf",
+              "https://unex.edu.br/wp-content/uploads/2026/11/3-Aditivo-do-edital-Processo-Seletivo-Por-transferencia-externa-Medicina-UNEX-2027.1.pdf"
+            ],
+            [
+              "https://unex.edu.br/wp-content/uploads/2022/07/2°-Aditivo-do-edital-Processo-Seletivo-Por-transferencia-externa-Medicina-UNEX-2027.1.A.pdf",
+              "https://unex.edu.br/wp-content/uploads/2022/07/Edital-1°processo-seletivo-por-Transferencia-Externa-Medicina-UNEX-2027.1-A-3.pdf",
+              "https://unex.edu.br/wp-content/uploads/2026/11/4-Aditivo-Edital-Transferencia-Externa-Medicina-UNEX-2027.1.pdf",
+              "https://unex.edu.br/wp-content/uploads/2026/11/3-Aditivo-do-edital-Processo-Seletivo-Por-transferencia-externa-Medicina-UNEX-2027.1.pdf",
+              "https://unex.edu.br/wp-content/uploads/2026/12/5°-Aditivo-do-edital-Processo-Seletivo-Por-transferencia-externa-Medicina-UNEX-2027.1.pdf"
             ]
           ]
         }
@@ -2276,6 +2298,46 @@
     "lat": -21.1449,
     "lon": -41.6822,
     "situacao": "aberto"
+  },
+  {
+    "id": "4d70d4d648ab",
+    "faculdade_id": "uninga-maringa",
+    "url_edital": "https://uninga.br/wp-content/uploads/2019/03/EDITAL-220-MEDICINA-Vestibular-agendado-transf.-portador-ENEM_1a-serie-2027-1.pdf",
+    "modalidade": "interna",
+    "semestre_ingresso": "2027.1",
+    "inscricao_inicio": "2026-12-14",
+    "inscricao_fim": "2026-12-14",
+    "taxa_inscricao": 50.0,
+    "criterio_selecao": "prova, análise de histórico/documentos",
+    "aceita_curso_exterior": true,
+    "vagas_texto": [
+      "de vagas remanescentes decorrentes do Processo Seletivo Vestibular Medicina 2027, torna pública a",
+      "abertura do Processo Seletivo Complementar para preenchimento de vagas remanescentes da 1ª série",
+      "1. DO CURSO, DA SÉRIE E DAS VAGAS",
+      "1.1 O presente Edital destina-se ao preenchimento das vagas remanescentes da 1ª série do Curso de",
+      "1.2 Serão disponibilizadas as vagas remanescentes efetivamente existentes, observadas as matrículas",
+      "decorrentes do Processo Seletivo Vestibular Medicina 2027, o limite de vagas autorizado para o curso e"
+    ],
+    "evidencias": {
+      "semestre_ingresso": 1,
+      "inscricao_inicio": 2,
+      "inscricao_fim": 18,
+      "taxa_inscricao": 2,
+      "criterio_selecao": 3,
+      "aceita_curso_exterior": 5,
+      "vagas_texto": 1
+    },
+    "fonte_dados": "regras",
+    "status": "conferir",
+    "atualizado_em": "2026-12-17",
+    "detectado_em": "2026-12-17",
+    "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF.",
+    "instituicao": "Centro Universitário Ingá (UNINGÁ)",
+    "cidade_uf": "Maringá/PR",
+    "tipo": "particular",
+    "lat": -23.4205,
+    "lon": -51.9333,
+    "situacao": "encerrado"
   },
   {
     "id": "f17b0d544aee",
