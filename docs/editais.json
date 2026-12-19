@@ -2256,7 +2256,7 @@
     "tipo": "pública estadual",
     "lat": -22.3246,
     "lon": -49.0871,
-    "situacao": "aberto",
+    "situacao": "encerrado",
     "conferir_campos": {
       "edital": "Datas suspeitas: inscricao_inicio com ano improvável (2007-12-20)."
     }
