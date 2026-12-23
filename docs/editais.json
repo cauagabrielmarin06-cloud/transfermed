@@ -1700,13 +1700,33 @@
     "status": "conferir",
     "atualizado_em": "2026-11-06",
     "detectado_em": "2026-11-06",
-    "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF.",
+    "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF. Retificação publicada em 2026-12-23: confira as mudanças.",
     "instituicao": "Universidade de Vassouras (Univassouras)",
     "cidade_uf": "Vassouras/RJ",
     "tipo": "particular",
     "lat": -22.4059,
     "lon": -43.6686,
-    "situacao": "em breve"
+    "situacao": "em breve",
+    "retificacoes": [
+      "https://transferenciareingressomedicina.univassouras.edu.br/wp-content/uploads/2026/12/Cronograma-da-Transferencia-Externa-2027.1-Retificado-em-23-12-2026.pdf"
+    ],
+    "conferir_campos": {
+      "edital": "Retificação publicada em 2026-12-23: confira as mudanças."
+    },
+    "versoes": [
+      {
+        "em": "2026-12-23",
+        "motivo": "reconferência",
+        "mudou": {
+          "retificacoes": [
+            null,
+            [
+              "https://transferenciareingressomedicina.univassouras.edu.br/wp-content/uploads/2026/12/Cronograma-da-Transferencia-Externa-2027.1-Retificado-em-23-12-2026.pdf"
+            ]
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "0123523bbfc2",
@@ -1736,13 +1756,33 @@
     "status": "conferir",
     "atualizado_em": "2026-12-02",
     "detectado_em": "2026-12-02",
-    "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF.",
+    "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF. Retificação publicada em 2026-12-23: confira as mudanças.",
     "instituicao": "Universidade de Vassouras (Univassouras)",
     "cidade_uf": "Vassouras/RJ",
     "tipo": "particular",
     "lat": -22.4059,
     "lon": -43.6686,
-    "situacao": "em breve"
+    "situacao": "em breve",
+    "retificacoes": [
+      "https://transferenciareingressomedicina.univassouras.edu.br/wp-content/uploads/2026/12/Cronograma-da-Transferencia-Externa-2027.1-Retificado-em-23-12-2026.pdf"
+    ],
+    "conferir_campos": {
+      "edital": "Retificação publicada em 2026-12-23: confira as mudanças."
+    },
+    "versoes": [
+      {
+        "em": "2026-12-23",
+        "motivo": "reconferência",
+        "mudou": {
+          "retificacoes": [
+            null,
+            [
+              "https://transferenciareingressomedicina.univassouras.edu.br/wp-content/uploads/2026/12/Cronograma-da-Transferencia-Externa-2027.1-Retificado-em-23-12-2026.pdf"
+            ]
+          ]
+        }
+      }
+    ]
   },
   {
     "id": "8cd3c3caef6c",
