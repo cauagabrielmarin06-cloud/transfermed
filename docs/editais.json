@@ -16024,5 +16024,37 @@
     "lat": -23.0816,
     "lon": -47.2101,
     "situacao": "desconhecida"
+  },
+  {
+    "id": "76bfe9dc744b",
+    "faculdade_id": "unipac-jf",
+    "url_edital": "https://unipacjf.com.br/wp-content/uploads/2026/12/Edital-Tranferenciaobtencao-de-titulo-12027.pdf",
+    "modalidade": "externa",
+    "semestre_ingresso": "2027.1",
+    "aceita_curso_exterior": false,
+    "vagas_texto": [
+      "período do curso de Medicina. Não serão ofertadas vagas do 9º ao 12º períodos (Internato).",
+      "6. O número de vagas a serem preenchidas por meio do Processo Seletivo de Transferência e Obtenção",
+      "de Novo Título objeto deste Edital será de 15 (quinze) vagas.",
+      "6.1. Ao número mínimo de vagas previsto poderão ser acrescidas vagas decorrentes de cancelamento,",
+      "6.2. Caso não sejam preenchidas todas as vagas a serem ofertadas, a FAME/JF poderá promover novo",
+      "7. Os candidatos classificados no Processo Seletivo até o limite das vagas disponíveis deverão requerer"
+    ],
+    "evidencias": {
+      "semestre_ingresso": 1,
+      "aceita_curso_exterior": 1,
+      "vagas_texto": 1
+    },
+    "fonte_dados": "regras",
+    "status": "conferir",
+    "atualizado_em": "2026-12-24",
+    "detectado_em": "2026-12-24",
+    "observacao": "Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF.",
+    "instituicao": "Universidade Presidente Antônio Carlos (UNIPAC) – Juiz de Fora",
+    "cidade_uf": "Juiz de Fora/MG",
+    "tipo": "particular",
+    "lat": -21.7595,
+    "lon": -43.3398,
+    "situacao": "desconhecida"
   }
 ]

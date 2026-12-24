@@ -1,10 +1,10 @@
 # Relatório de qualidade dos dados
 
-Gerado em 2026-12-23T13:45:24-03:00 pelo radar.py.
+Gerado em 2026-12-24T13:47:13-03:00 pelo radar.py.
 
 - Faculdades na base: **235**
-- Editais na base: **254** (abertos agora: 34)
-- Editais com status "conferir": **147**
+- Editais na base: **255** (abertos agora: 34)
+- Editais com status "conferir": **148**
 
 ## Faculdades sem página de editais definida
 
@@ -107,33 +107,35 @@ Gerado em 2026-12-23T13:45:24-03:00 pelo radar.py.
 
 ## Páginas com erro nesta execução
 
-- União das Faculdades dos Grandes Lagos (UNILAGO): página https://transferencia.unilago.edu.br/ (HTTPSConnectionPool(host='transferencia.unilago.edu.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='transferencia.unilago.edu.br', port=443) at 0x7f1fb63f7710>, 'Connection to transferencia.unilago.edu.br timed out. (connect timeout=30)')))
-- União das Faculdades dos Grandes Lagos (UNILAGO): busca WordPress (HTTPSConnectionPool(host='unilago.riopreto.br', port=443): Max retries exceeded with url: /wp-json/wp/v2/media?search=transferencia+medicina&mime_type=application%2Fpdf&per_page=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='unilago.riopreto.br', port=443) at 0x7f1fb689a3f0>, 'Connection to unilago.riopreto.br timed out. (connect timeout=30)')))
-- Universidade de Fortaleza (UNIFOR): https://unifor.br/documents/d/graduacao/edital-52_2026-transferencia-medicina (ReadTimeout: HTTPSConnectionPool(host='unifor.br', port=443): Read timed out. (read timeout=30))
+- União das Faculdades dos Grandes Lagos (UNILAGO): página https://transferencia.unilago.edu.br/ (HTTPSConnectionPool(host='transferencia.unilago.edu.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='transferencia.unilago.edu.br', port=443) at 0x7f625d6a5610>, 'Connection to transferencia.unilago.edu.br timed out. (connect timeout=30)')))
+- União das Faculdades dos Grandes Lagos (UNILAGO): busca WordPress (HTTPSConnectionPool(host='unilago.riopreto.br', port=443): Max retries exceeded with url: /wp-json/wp/v2/media?search=transferencia+medicina&mime_type=application%2Fpdf&per_page=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='unilago.riopreto.br', port=443) at 0x7f625d6a76b0>, 'Connection to unilago.riopreto.br timed out. (connect timeout=30)')))
+- Universidade de Fortaleza (UNIFOR): https://unifor.br/documents/d/graduacao/edital-52_2026-transferencia-medicina (HTTPError: 502 Server Error: Bad Gateway for url: https://unifor.br/documents/d/graduacao/edital-52_2026-transferencia-medicina)
 - Universidade de Taubaté (UNITAU) – campus Caraguatatuba: página https://unitau.br/concursos (403 Client Error: Forbidden for url: https://unitau.br/concursos)
 - Universidade de Taubaté (UNITAU) – campus Cruzeiro: página https://unitau.br/concursos (403 Client Error: Forbidden for url: https://unitau.br/concursos)
 - Faculdade São Leopoldo Mandic – Araras: https://slmandic.edu.br/wp-content/uploads/2023/12/Edital-de-Transferencia-005.2023.2-Faculdade-SL-Mandic-de-Araras-1.pdf (HTTPError: 500 Server Error: Internal Server Error for url: https://bkp.slmandic.edu.br/wp-content/uploads/2023/12/Edital-de-Transferencia-005.2023.2-Faculdade-SL-Mandic-de-Araras-1.pdf)
 - Faculdade de Medicina de Bauru (FMBRU-USP): página https://www.fuvest.br/transferencia/ (HTTPSConnectionPool(host='www.fuvest.br', port=443): Max retries exceeded with url: /transferencia/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))))
 - Centro Universitário Municipal de Franca (Uni-FACEF): página https://www.unifacef.com.br/tag/transferencia-medicina/ (403 Client Error: Forbidden for url: https://www.unifacef.com.br/tag/transferencia-medicina/)
-- Universidade de Mogi das Cruzes (UMC): https://portal.umc.br/transferencias/medicina/inscricao.php (ConnectTimeout: HTTPSConnectionPool(host='portal.umc.br', port=443): Max retries exceeded with url: /transferencias/medicina/inscricao.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.umc.br', port=443) at 0x7f1fb6e19880>, 'Connection to portal.umc.br timed out. (connect timeout=30)')))
-- Universidade de Mogi das Cruzes (UMC): https://portal.umc.br/transferencias/medicina/reemissao.php (ConnectTimeout: HTTPSConnectionPool(host='portal.umc.br', port=443): Max retries exceeded with url: /transferencias/medicina/reemissao.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.umc.br', port=443) at 0x7f1fb553b1d0>, 'Connection to portal.umc.br timed out. (connect timeout=30)')))
+- Universidade de Mogi das Cruzes (UMC): https://portal.umc.br/transferencias/medicina/inscricao.php (ConnectTimeout: HTTPSConnectionPool(host='portal.umc.br', port=443): Max retries exceeded with url: /transferencias/medicina/inscricao.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.umc.br', port=443) at 0x7f625cba3020>, 'Connection to portal.umc.br timed out. (connect timeout=30)')))
+- Universidade de Mogi das Cruzes (UMC): https://portal.umc.br/transferencias/medicina/reemissao.php (ConnectTimeout: HTTPSConnectionPool(host='portal.umc.br', port=443): Max retries exceeded with url: /transferencias/medicina/reemissao.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='portal.umc.br', port=443) at 0x7f625ce0a180>, 'Connection to portal.umc.br timed out. (connect timeout=30)')))
 - Centro Universitário FUNVIC (UNIFUNVIC): página https://www.unifunvic.edu.br/medicina.html (403 Client Error: Forbidden for url: https://www.unifunvic.edu.br/medicina.html)
 - Faculdade de Medicina de Ribeirão Preto (FMRP-USP): página https://www.fuvest.br/transferencia/ (HTTPSConnectionPool(host='www.fuvest.br', port=443): Max retries exceeded with url: /transferencia/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))))
 - Faculdade de Medicina de Ribeirão Preto (FMRP-USP): busca WordPress (HTTPSConnectionPool(host='www.fmrp.usp.br', port=443): Max retries exceeded with url: /wp-json/wp/v2/media?search=transferencia+medicina&mime_type=application%2Fpdf&per_page=50 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))))
 - Centro Universitário Claretiano – Rio Claro: página https://claretiano.edu.br/ (403 Client Error: Forbidden for url: https://claretiano.edu.br/)
+- Centro Universitário Lusíada (UNILUS): página https://www.unilus.edu.br/processo_seletivo (HTTPSConnectionPool(host='www.unilus.edu.br', port=443): Max retries exceeded with url: /processo_seletivo (Caused by NameResolutionError("HTTPSConnection(host='www.unilus.edu.br', port=443): Failed to resolve 'www.unilus.edu.br' ([Errno -3] Temporary failure in name resolution)")))
 - Faculdade de Medicina da Universidade de São Paulo (FMUSP): página https://www.fuvest.br/transferencia/ (HTTPSConnectionPool(host='www.fuvest.br', port=443): Max retries exceeded with url: /transferencia/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))))
 - Escola Paulista de Medicina (UNIFESP): página https://ingresso.unifesp.br/formas-de-ingresso/transferencias (403 Client Error: Forbidden for url: https://ingresso.unifesp.br/formas-de-ingresso/transferencias)
 - Universidade de Taubaté (UNITAU) – Taubaté: página https://unitau.br/concursos (403 Client Error: Forbidden for url: https://unitau.br/concursos)
 - Universidade Federal de Minas Gerais (UFMG): página https://site.copeve.ufmg.br/concursos/236 (HTTPSConnectionPool(host='site.copeve.ufmg.br', port=443): Max retries exceeded with url: /concursos/236 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))))
-- Centro Universitário de Caratinga (UNEC): busca WordPress (HTTPSConnectionPool(host='unec.edu.br', port=443): Max retries exceeded with url: /wp-json/wp/v2/media?search=transferencia+medicina&mime_type=application%2Fpdf&per_page=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='unec.edu.br', port=443) at 0x7f1fb5d4db20>, 'Connection to unec.edu.br timed out. (connect timeout=30)')))
-- Universidade de Itaúna (UIT): página https://uit.br/site/transferencias/ (523 Server Error: <none> for url: https://uit.br/site/transferencias/)
-- Universidade Presidente Antônio Carlos (UNIPAC) – Juiz de Fora: https://unipacjf.com.br/wp-content/uploads/2025/12/Edital-Tranferenciaobtencao-de-titulo-12026-1.pdf (HTTPError: 404 Client Error: Not Found for url: https://unipacjf.com.br/wp-content/uploads/2025/12/Edital-Tranferenciaobtencao-de-titulo-12026-1.pdf)
+- Centro Universitário de Caratinga (UNEC): busca WordPress (HTTPSConnectionPool(host='unec.edu.br', port=443): Max retries exceeded with url: /wp-json/wp/v2/media?search=transferencia+medicina&mime_type=application%2Fpdf&per_page=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='unec.edu.br', port=443) at 0x7f625d3f7680>, 'Connection to unec.edu.br timed out. (connect timeout=30)')))
 - Universidade do Estado de Minas Gerais (UEMG) – Passos: página https://www.uemg.br/component/content/article/178-graduacao/proen/estude-na-uemg/reopcao-transferencia-externa-e-obtencao-de-novo-titulo/426-reopcao-transferencia-externa-e-obtencao-de-novo-titulo (403 Client Error: Forbidden for url: https://www.uemg.br/component/content/article/178-graduacao/proen/estude-na-uemg/reopcao-transferencia-externa-e-obtencao-de-novo-titulo/426-reopcao-transferencia-externa-e-obtencao-de-novo-titulo)
+- Centro Universitário de Patos de Minas (UNIPAM): página https://ingresso.unipam.edu.br/transferencia.php?id=3 (522 Server Error: <none> for url: https://ingresso.unipam.edu.br/transferencia.php?id=3)
+- Centro Universitário do Sul de Minas (UNIS): página https://medicina.unis.edu.br/edital (HTTPSConnectionPool(host='medicina.unis.edu.br', port=443): Max retries exceeded with url: /edital (Caused by NameResolutionError("HTTPSConnection(host='medicina.unis.edu.br', port=443): Failed to resolve 'medicina.unis.edu.br' ([Errno -3] Temporary failure in name resolution)")))
 - Universidade Federal da Bahia (UFBA) – Faculdade de Medicina da Bahia: página https://ingresso.ufba.br/vagas-residuais-2026 (HTTPSConnectionPool(host='ingresso.ufba.br', port=443): Max retries exceeded with url: /vagas-residuais-2026 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))))
 - Universidade Federal da Bahia (UFBA) – Campus Anísio Teixeira: página https://ingresso.ufba.br/vagas-residuais-2026 (HTTPSConnectionPool(host='ingresso.ufba.br', port=443): Max retries exceeded with url: /vagas-residuais-2026 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))))
+- Universidade Federal do Sul da Bahia (UFSB) – Teixeira de Freitas: página https://ufsb.edu.br/ingresso/transferencia-externa (HTTPSConnectionPool(host='ufsb.edu.br', port=443): Max retries exceeded with url: /ingresso/transferencia-externa (Caused by ConnectTimeoutError(<HTTPSConnection(host='ufsb.edu.br', port=443) at 0x7f625c86f710>, 'Connection to ufsb.edu.br timed out. (connect timeout=30)')))
 - Universidade Federal do Oeste da Bahia (UFOB): página https://ufob.edu.br/vagaresidual (403 Client Error: Forbidden for url: https://ufob.edu.br/vagaresidual)
 - Centro Universitário UniFamec: página https://unifamec.edu.br/ingresso/transferencia-externa/ (HTTPSConnectionPool(host='unifamec.edu.br', port=443): Max retries exceeded with url: /ingresso/transferencia-externa/ (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'unifamec.edu.br'. (_ssl.c:1011)"))))
-- Escola de Medicina Souza Marques (FTESM): página https://wp.souzamarques.br/formas-de-ingresso/ (HTTPSConnectionPool(host='wp.souzamarques.br', port=443): Max retries exceeded with url: /formas-de-ingresso/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='wp.souzamarques.br', port=443) at 0x7f1fb5908620>, 'Connection to wp.souzamarques.br timed out. (connect timeout=30)')))
+- Escola de Medicina Souza Marques (FTESM): página https://wp.souzamarques.br/formas-de-ingresso/ (HTTPSConnectionPool(host='wp.souzamarques.br', port=443): Max retries exceeded with url: /formas-de-ingresso/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='wp.souzamarques.br', port=443) at 0x7f625d456930>, 'Connection to wp.souzamarques.br timed out. (connect timeout=30)')))
 
 ## Editais novos detectados pelo robô (revisar à mão para publicar com dados)
 
@@ -168,6 +170,7 @@ Gerado em 2026-12-23T13:45:24-03:00 pelo radar.py.
 - Centro Universitário Ingá (UNINGÁ): [PDF](https://uninga.br/wp-content/uploads/2025/12/EDITAL-295-Transferência-Externa-e-Interna-Medicina-2026.pdf) · detectado em 2026-11-03
 - Centro Universitário Integrado – Campo Mourão: [2026.1](https://storage.googleapis.com/cms-site-integrado/Edital_028_2025_Seletivo_Medicina_2026_1_PD_TE_TI_docx_98fddb1c7c/Edital_028_2025_Seletivo_Medicina_2026_1_PD_TE_TI_docx_98fddb1c7c.pdf) · detectado em 2026-12-11
 - Centro Universitário de Indaiatuba (UniMAX): [PDF](https://unimax.edu.br/wp-content/uploads/2026/11/Adendo-01-Edital-Medicina-2027.1-Vagas-Remanescentes-Transferencia-VR-MED-26-005.pdf) · detectado em 2026-11-17
+- Universidade Presidente Antônio Carlos (UNIPAC) – Juiz de Fora: [2027.1](https://unipacjf.com.br/wp-content/uploads/2026/12/Edital-Tranferenciaobtencao-de-titulo-12027.pdf) · detectado em 2026-12-24
 
 ## Editais com status "conferir"
 
@@ -320,6 +323,7 @@ Gerado em 2026-12-23T13:45:24-03:00 pelo radar.py.
 | Afya Centro Universitário de Itaperuna (antigo UNIREDENTOR) | externa | [Edital nº 02/2027](https://cdn.prod.website-files.com/632c5d06b7235f718a705f20/6aa08080ccf3848bc6aab615_Afya%20Ita%20Edital%20Geral%20unificado%20_%20TE%20PD%20ENEM%20AB%20ABITUR%202027.1%20SEM%20FIADOR%203%20(1)%20(1).pdf) | campos essenciais vazios |
 | Afya Centro Universitário de Itaperuna (antigo UNIREDENTOR) | portador_diploma | [Edital nº 02/2027](https://cdn.prod.website-files.com/632c5d06b7235f718a705f20/6aa08080ccf3848bc6aab615_Afya%20Ita%20Edital%20Geral%20unificado%20_%20TE%20PD%20ENEM%20AB%20ABITUR%202027.1%20SEM%20FIADOR%203%20(1)%20(1).pdf) | campos essenciais vazios |
 | Centro Universitário de Indaiatuba (UniMAX) | externa | [link](https://unimax.edu.br/wp-content/uploads/2026/11/Adendo-01-Edital-Medicina-2027.1-Vagas-Remanescentes-Transferencia-VR-MED-26-005.pdf) | Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF. |
+| Universidade Presidente Antônio Carlos (UNIPAC) – Juiz de Fora | externa | [link](https://unipacjf.com.br/wp-content/uploads/2026/12/Edital-Tranferenciaobtencao-de-titulo-12027.pdf) | Lido automaticamente por regras simples: confira semestre, datas e vagas no PDF. |
 
 ## Campos vazios
 
@@ -459,6 +463,7 @@ Gerado em 2026-12-23T13:45:24-03:00 pelo radar.py.
 | Faculdade de Medicina de Jundiaí (FMJ) | Edital FMJ nº 047/2025 | inscricao_fim |
 | Universidade de Vassouras (Univassouras) | https://selecao.econrio.com.br/modulo/arquivos/26097/inscricao/edital/26097_-_edital__pd_medicina_vassouras_2026-2.pdf | inscricao_fim, aceita_curso_exterior |
 | Centro Universitário de Indaiatuba (UniMAX) | https://unimax.edu.br/wp-content/uploads/2026/11/Adendo-01-Edital-Medicina-2027.1-Vagas-Remanescentes-Transferencia-VR-MED-26-005.pdf | semestre_ingresso, inscricao_fim, vagas, taxa_inscricao, criterio_selecao, aceita_curso_exterior |
+| Universidade Presidente Antônio Carlos (UNIPAC) – Juiz de Fora | https://unipacjf.com.br/wp-content/uploads/2026/12/Edital-Tranferenciaobtencao-de-titulo-12027.pdf | inscricao_fim, vagas, taxa_inscricao, criterio_selecao |
 
 ## Editais sem página do PDF registrada (evidências)
 
