@@ -1,5 +1,5 @@
 {
- "ultima_execucao": "2026-12-23",
+ "ultima_execucao": "2026-12-24",
  "historico": [
   {
    "dia": "2026-11-06",
@@ -241,12 +241,19 @@
    "dia": "2026-12-23",
    "falhas": 0,
    "chaves": []
+  },
+  {
+   "dia": "2026-12-24",
+   "falhas": 1,
+   "chaves": [
+    "guardiao:pdfs"
+   ]
   }
  ],
  "quarentena": 4,
- "aguardando_conferencia": 16,
+ "aguardando_conferencia": 17,
  "paginas_no_sitemap": 471,
  "rls_anon": "ok",
- "rls_conferido_em": "2026-12-23",
+ "rls_conferido_em": "2026-12-24",
  "dmarc": "none"
 }
