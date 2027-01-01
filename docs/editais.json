@@ -15217,8 +15217,10 @@
     },
     "conferir_campos": {
       "data_resultado": "p. 4: resultado em 13/12/2023 (item 3.4), mas a entrevista do Grupo III é em 14/12/2023 (item 3.3), depois do resultado",
-      "vagas": "p. 1: 12 vagas no total, sem divisão por grupo ou período"
-    }
+      "vagas": "p. 1: 12 vagas no total, sem divisão por grupo ou período",
+      "edital": "Datas suspeitas: inscricao_inicio com ano improvável (2023-09-11); inscricao_fim com ano improvável (2023-12-05); data_prova com ano improvável (2023-12-10)."
+    },
+    "observacao": "Datas suspeitas: inscricao_inicio com ano improvável (2023-09-11); inscricao_fim com ano improvável (2023-12-05); data_prova com ano improvável (2023-12-10)."
   },
   {
     "id": "6a3a5337e95b",
@@ -15280,8 +15282,10 @@
       "outras_restricoes": "3-5"
     },
     "conferir_campos": {
-      "vagas": "p. 1: 12 vagas no total, compartilhadas com transferência de Medicina e de áreas afins"
-    }
+      "vagas": "p. 1: 12 vagas no total, compartilhadas com transferência de Medicina e de áreas afins",
+      "edital": "Datas suspeitas: inscricao_inicio com ano improvável (2023-09-11); inscricao_fim com ano improvável (2023-12-05); data_prova com ano improvável (2023-12-10)."
+    },
+    "observacao": "Datas suspeitas: inscricao_inicio com ano improvável (2023-09-11); inscricao_fim com ano improvável (2023-12-05); data_prova com ano improvável (2023-12-10)."
   },
   {
     "instituicao": "Estácio IDOMED – Ribeirão Preto",
