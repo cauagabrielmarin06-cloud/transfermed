@@ -1,13 +1,6 @@
 {
- "ultima_execucao": "2027-01-01",
+ "ultima_execucao": "2027-01-02",
  "historico": [
-  {
-   "dia": "2026-11-06",
-   "falhas": 1,
-   "chaves": [
-    "guardiao:pdfs"
-   ]
-  },
   {
    "dia": "2026-11-07",
    "falhas": 1,
@@ -288,12 +281,17 @@
    "dia": "2027-01-01",
    "falhas": 0,
    "chaves": []
+  },
+  {
+   "dia": "2027-01-02",
+   "falhas": 0,
+   "chaves": []
   }
  ],
  "quarentena": 4,
  "aguardando_conferencia": 16,
  "paginas_no_sitemap": 471,
  "rls_anon": "ok",
- "rls_conferido_em": "2027-01-01",
+ "rls_conferido_em": "2027-01-02",
  "dmarc": "none"
 }
